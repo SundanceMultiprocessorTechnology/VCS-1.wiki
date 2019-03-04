@@ -94,3 +94,5 @@ The Linux Stack documentation is composed of two main documents:
 # VS-2 ECS demo.
   
 Watch a demo of the VS-2 in action [here](https://www.youtube.com/embed/6Sulxu4tU-E).
+
+[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
