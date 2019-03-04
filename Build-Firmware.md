@@ -264,3 +264,4 @@ FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 + Insert the SD card in the board, and when it boots, User="ubuntu", Password="temppwd".
 
 
+[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
