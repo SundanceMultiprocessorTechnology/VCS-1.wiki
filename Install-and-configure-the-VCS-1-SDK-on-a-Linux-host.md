@@ -18,8 +18,8 @@ now one just need to clone the repository, compile and run.
 ```
 $ mkdir ~/repositories
 $ cd ~/repositories
-$ git clone https://github.com/SundanceMultiprocessorTechnology/VCS-1_SDK.git
-$ cd ~/repositories/VCS-1_SDK/src
+$ git clone https://github.com/SundanceMultiprocessorTechnology/VCS-1.git
+$ cd ~/repositories/VCS-1/Software/VCS-1_SDK
 $ make
 $ ./emc2-fm191
 ```
