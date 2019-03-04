@@ -23,3 +23,5 @@ $ cd ~/repositories/VCS-1_SDK/src
 $ make
 $ ./emc2-fm191
 ```
+
+[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
