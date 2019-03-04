@@ -168,5 +168,5 @@ If all the things were successful, you will see Ubuntu booting up on the EMC2 bo
 
 All done, Enjoy Ubuntu on ZYNQ!
 
-[Sundance Multiprocessor Technology](http://www.sundance.com), Ltd. (c) 2018 All rights reserved
+[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
 
