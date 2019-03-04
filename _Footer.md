@@ -1,1 +1,1 @@
-2019 (C) Sundance Multiprocessor Technologies Ltd., All rights reserved
+2019 (C) [Sundance Multiprocessor Technologies Ltd.](www.sundance.com), All rights reserved
