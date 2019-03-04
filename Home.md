@@ -6,9 +6,9 @@ The VCS-1 SDK is made available using the GPL-V3 open source license.
 # Navigation
 1. VCS-1 SDK
 
-1.1 [Install and configure MQTT on a Linux host](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Install-and-configure-MQTT-on-a-Linux-host)
+1.1 [Install and configure MQTT on a Linux host](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Install-and-configure-VCS-1-SDK-on-a-Linux-host)
 
-1.2 [Install and configure MQTT on a Windows host](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Install-and-configure-MQTT-on-a-Windows-host)
+1.2 [Install and configure MQTT on a Windows host](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Install-and-configure-VCS-1-SDK-on-a-Windows-host)
 
 # Contacts
 * Pedro Machado <pedro.m@sundance.com>
