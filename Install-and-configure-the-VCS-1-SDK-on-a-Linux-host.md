@@ -1,7 +1,7 @@
 ## Requirements
 * EMC2-Zxxx
 * FM191-Rxx
-* Ubuntu 16.04.4 LTS Armhf/x64 or above
+* Ubuntu 18.04 LTS Armhf/x64 or above
 * Mosquitto broker (only required for local tests. Details provided in the meeting the requirements section)
 * paho.mqtt.c (details provided in the meeting the requirements section)
 * paho.mqtt.cpp (details provided in the meeting the requirements section)
