@@ -75,3 +75,5 @@ If everything went well the User should be able to start ROS by running the foll
 roscore
 ```
 For the next steps, Sundance encourage Users to follow the ROS tutorials that can be found in [ROS website](http://wiki.ros.org/ROS/Tutorials).
+
+[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
