@@ -14,5 +14,7 @@ The VCS-1 SDK is made available using the GPL-V3 open source license.
 
 2. [Read Serial Number](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Read-Serial-Number)
 
+3. [Build Firmware](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
+
 # Contacts
 * Pedro Machado <pedro.m@sundance.com>
