@@ -16,7 +16,11 @@ The VCS-1 SDK is made available using the GPL-V3 open source license.
 
 3. [Build Firmware](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 
-4. [VS-2 Embedded Computing System](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/VS-2-Embedded-Computing-System)
+4. [Install Ubuntu Linux on the VCS-1](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Install-Ubuntu-Linux-on-the-VCS-1) 
+
+5.
+
+6. [VS-2 Embedded Computing System](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/VS-2-Embedded-Computing-System)
 
 # Contacts
 * Pedro Machado <pedro.m@sundance.com>
