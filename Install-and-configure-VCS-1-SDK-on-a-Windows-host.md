@@ -34,7 +34,7 @@ Two ways to install CDT, depending on whether you have previously installed an E
 
 If you have already installed "Eclipse for Java Developers" or other Eclipse packages, you could install the CDT plug-in as follows:
 1. Launch Eclipse ⇒ Help ⇒ Install New Software ⇒ In "Work with" field, pull down the drop-down menu and select "Kepler - http://download.eclipse.org/releases/kepler" (or juno for Eclipse 4.2; or helios for Eclipse 3.7). In "Name" box, expand "Programming Language" node ⇒ Check "C/C++ Development Tools" ⇒ "Next" ⇒ ... ⇒ "Finish".
-2. If you have not install any Eclipse package, you could download "Eclipse IDE for C/C++ Developers" from [here](http://www.eclipse.org/downloads), and unzip the downloaded file into a directory of your choice.
+2. If you have not to install any Eclipse package, you could download "Eclipse IDE for C/C++ Developers" from [here](http://www.eclipse.org/downloads), and unzip the downloaded file into a directory of your choice.
 
 ## Testing Eclipse and Cygwin
 
@@ -51,7 +51,7 @@ For each C++ application, you need to create a project to keep all the source co
 To create a new C++ project:
 
     Choose "File" menu ⇒ "New" ⇒ Project... ⇒ C/C++ ⇒ C++ project.
-    The "C++ Project" dialog pops up.
+    The "C++ Project" dialogue pops up.
         In "Project name" field, enter "FirstProject".
         In "Project Types" box, select "Executable" ⇒ "Empty Project".
         In "Toolchains" box, choose your compiler, e.g., "Cygwin GCC" or "MinGW GCC" ⇒ Next.
@@ -60,7 +60,7 @@ To create a new C++ project:
 Step 2: Write a Hello-world C++ Program
 
     In the "Project Explorer" (leftmost panel) ⇒ Right-click on "FirstProject" (or use the "File" menu) ⇒ New ⇒ Source File.
-    The "New Source File" dialog pops up.
+    The "New Source File" dialogue pops up.
         In "Source file" field, enter "Hello.cpp".
         Click "Finish".
     The source file "Hello.cpp" opens on the editor panel (double-click on "test.cpp" to open if necessary). Enter the following codes:
@@ -142,12 +142,12 @@ $ cd ../../../eclipse-workspace
 now one just need to clone the repository, compile and run.
 
 ```
-$ git clone https://github.com/SundanceMultiprocessorTechnology/VCS-1_FM191_Windows_SDK.git
-$ cd VCS-1_FM191_Windows_SDK/src
+$ git clone https://github.com/SundanceMultiprocessorTechnology/VCS-1.git
+$ cd VCS-1/Software/FM191_SDK
 $ make
 $ ./emc2-fm191.exe
 ```
-Please be aware that communication between the Windows machine with the VCS-1 is made using mqtt.Therefore we invite the user to read the following article [MQTT C++ Client for Posix and Windows](https://www.eclipse.org/paho/clients/cpp/).  **Please note** that the user is allowed to compile the project in eclypse but **must lunch** the binary file from the Cygwin terminal.
+Please be aware that communication between the Windows machine with the VCS-1 is made using mqtt. Therefore we invite the user to read the following article [MQTT C++ Client for Posix and Windows](https://www.eclipse.org/paho/clients/cpp/).  **Please note** that the user is allowed to compile the project in eclipse but **must lunch** the binary file from the Cygwin terminal.
 
 
 [Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
