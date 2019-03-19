@@ -1,41 +1,54 @@
 # Introduction
-EMC2-DP is a carrier board, compatible with different SoMs. The system described uses a TE0715-30 module, which has a Zynq Z7030 chip. 
-In order to use this carrier board with FM191 (FMC module), a hardware design must be done, in order for the ARM processor to configure the programmable logic with the required packages that allow the user to interact with the UART ADCs, SPI DAC or different I/Os. 
+The VCS-1 (Vision, Control and Sensors) is a hardware kit intended to perform vision applications in real time using ZYNQ (ARM + FPGA) architectures using embedded LINUX.
 
-This repository assumes the user has the corresponding license for Vivado 17.4, and installed Petalinux 17.4. 
-The hardware design is automatically generated through .tcl commands in Vivado, the only required files are:
-* .tcl script to generate the design
-* The board files (TE0715-30-1C) 
-* A custom IP (SPI_Buffering within IP_Repo) 
-* The constraints file (.xdc)
+This kit is also known as TSK-AGRI (TULIPP Starter Kit - AGRI) from TULIPP whose design exploits the concept of low-power heterogeneous computing systems providing a platform useful for applications such as medical x-ray, embedded image processing for UAVs or automotive applications running under a defined RTOS. (www.tulipp.eu).
 
-In addition, "design_1_wrapper.hdf" is included as a backup to generate the kernel from it.
+The VCS-1 kit is comprised of:
+* EMC2-DP, a carrier board, compatible with different SoMs. 
+https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
+Currently, software support is given for the following SoMs:
 
-Also, if the user wants to generate a standalone test, with a BOOT.bin file, in the repository:
-* SDK_Script file
-* Firmware_FM191.c source code
+** TE0715-30 (Zynq 7000 Z7030) https://www.sundance.technology/som-cariers/pc104-boards/emc2-z7030/
+** TE0820-3EG(Zynq Ultrascale+ ZU3EG) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu3eg/
+** TE0820-4EV (Zynq Ultrascale+ ZU4EV) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4ev/
+** TE0820-4CG (Zynq Ultrascale+ ZU4CG) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4cg/
+
+* FM191-RU V1, FMC module
+https://www.sundance.technology/system-on-modules-som/fmc-modules/adc-dac-fmc-modules/fm191/
+
+This repository assumes the user has the corresponding license for Vivado 17.4/18.3, and installed Petalinux 17.4/18.3. 
+
+The hardware design is automatically generated using scripts. The user should download the corresponding board files from here:
+https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles
+
+To create the hardware design, for each repository, "ZXXXX", which can be found here:
+https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/Firmware/201X.X
+(being 201X.X either 2017.4 or 2018.3).
+* .tcl script to generate the hardware design in Vivado.
+* IP Repo folder with required custom IPs.
+* .xdc constraints file.
+* .sh script to generate the hardware platform, FSBL and standalone app.
+* .c file with the standalone application code.
+* .bif to specify boot file generation paths.
 
 NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 
 # Building the firmware and generating standalone tests
 
 ## Steps:
+1. Place the board files inside <vivado_installation_path>/Xilinx/Vivado/201X.X/data/boards/board_files/
+2. Create a folder and extract inside the corresponding repository "ZXXXX".
+3. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM191_ZXXXX.tcl".
 
-1. Create a folder wherever you want. For example: "/home/me/MyProject"
-2. Extract in "/home/me/MyProject": "TE0715_30_1C", "FM191.tcl", "FM191.xdc" and "IP_Repo".
-3. Copy the folder "TE0715_30_1C" into: <vivado_installation_path>/Xilinx/Vivado/2017.4/data/boards/board_files/
-4. Open "FM191.tcl" in a text editor, and replace "\<path\>" for "/home/me/MyProject" (or your project's path) everywhere and save.
-5. Open Vivado 17.4
-6. Tools -> Run .tcl script -> browse FM191.tcl
+This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
++ \<project_path\>/FM191_ZXXXX\FM191_ZXXXX.runs/impl_1/\*.bit
++ \<project_path\>/FM191_ZXXXX\FM191_ZXXXX.sdk/\*.hdf
 
-This creates a project in "/home/me/MyProject", using the board files from Trenz you added. It generates the bitstream and exports the .hdf file too. They can be found at: 
-+ \<project_path\>/\<project_name\>.runs/impl_1/\*.bit
-+ \<project_path\>/\<project_name\>.sdk/\*.hdf
-
-## Standalone tests:
-1. `source <installationpath>/Xilinx/SDK/2017.4/settings64.sh`
-2. `xsdk -batch`
-3. `source \<project_path\>/SDK_Script.sh`
+4. In a terminal, open SDK in batch mode:
+`source <installationpath>/Xilinx/SDK/2017.4/settings64.sh`
+`xsdk -batch`
+5. Having SDK launched in batch mode:
+`source \<project_path\>/FM191_ZXXXX.sh`
 
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
 
