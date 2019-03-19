@@ -52,7 +52,7 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 * `source <installationpath>/Xilinx/SDK/2017.4/settings64.sh`
 * `xsdk -batch`
 5. Having SDK launched in batch mode:
-* `source \<project_path\>/FM191_ZXXXX.sh`
+* `source <project_path>/FM191_ZXXXX.sh`
 
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
 
