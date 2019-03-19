@@ -8,10 +8,10 @@ The VCS-1 kit is comprised of:
 https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
 Currently, software support is given for the following SoMs:
 
-+TE0715-30 (Zynq 7000 Z7030) https://www.sundance.technology/som-cariers/pc104-boards/emc2-z7030/
-+TE0820-3EG(Zynq Ultrascale+ ZU3EG) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu3eg/
-+TE0820-4EV (Zynq Ultrascale+ ZU4EV) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4ev/
-+TE0820-4CG (Zynq Ultrascale+ ZU4CG) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4cg/
++ TE0715-30 (Zynq 7000 Z7030) https://www.sundance.technology/som-cariers/pc104-boards/emc2-z7030/
++ TE0820-3EG(Zynq Ultrascale+ ZU3EG) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu3eg/
++ TE0820-4EV (Zynq Ultrascale+ ZU4EV) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4ev/
++ TE0820-4CG (Zynq Ultrascale+ ZU4CG) https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4cg/
 
 * FM191-RU V1, FMC module
 https://www.sundance.technology/system-on-modules-som/fmc-modules/adc-dac-fmc-modules/fm191/
