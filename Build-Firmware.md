@@ -48,7 +48,7 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
 
-4. Modify the .bif file, and replace "<projec_path>", writing the project's path.
+4. Modify the .bif file, and replace "<project_path>", writing the project's path.
 5. In a terminal, open SDK in batch mode:
 * `source <installationpath>/Xilinx/SDK/201X.X/settings64.sh`
 * `xsdk -batch`
