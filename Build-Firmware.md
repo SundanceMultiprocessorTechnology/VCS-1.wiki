@@ -45,8 +45,8 @@ NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 3. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM191_ZXXXX.tcl".
 
 This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
-+ \<project_path\>/FM191_ZXXXX\FM191_ZXXXX.runs/impl_1/\*.bit
-+ \<project_path\>/FM191_ZXXXX\FM191_ZXXXX.sdk/\*.hdf
++ \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
++ \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
 
 4. In a terminal, open SDK in batch mode:
 `source <installationpath>/Xilinx/SDK/2017.4/settings64.sh`
