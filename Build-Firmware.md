@@ -49,7 +49,7 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
 
 4. In a terminal, open SDK in batch mode:
-* `source <installationpath>/Xilinx/SDK/2017.4/settings64.sh`
+* `source <installationpath>/Xilinx/SDK/201X.X/settings64.sh`
 * `xsdk -batch`
 5. Having SDK launched in batch mode:
 * `source <project_path>/FM191_ZXXXX.sh`
