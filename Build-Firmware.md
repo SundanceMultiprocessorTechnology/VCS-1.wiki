@@ -48,10 +48,11 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
 
-4. In a terminal, open SDK in batch mode:
+4. Modify the .bif file, and replace "<projec_path>", writing the project's path.
+5. In a terminal, open SDK in batch mode:
 * `source <installationpath>/Xilinx/SDK/201X.X/settings64.sh`
 * `xsdk -batch`
-5. Having SDK launched in batch mode:
+6. Having SDK launched in batch mode:
 * `source <project_path>/FM191_ZXXXX.sh`
 
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
