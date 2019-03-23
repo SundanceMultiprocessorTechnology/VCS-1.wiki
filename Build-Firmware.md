@@ -99,9 +99,12 @@ except locale.Error:
     raise_sanity_error("You system needs to support the en_US.UTF-8 locale.", d)
 ```
 Disable initramfs in kernel configuration GUI at 
+
 * General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support’
 * Device Drivers -> Userspace I/O drivers -> Userspace I/O platform driver with generic IRQ handling -> set it as \<*\> 
+
 Following settings are required to enable Input device, multimedia and USB related settings
+
 * Device Drivers->Input device support->Event interface’
 * Device Drivers->Input device support->Keyboards’
 * Device Drivers->Input device support->Mouse interface’
@@ -112,14 +115,22 @@ Following settings are required to enable Input device, multimedia and USB relat
 * Device Drivers->HID support->Generic HID driver
 * Device Drivers->HID support->USB HID support->USB HID transport layer
 * Device Drivers -> SPI support -> User mode SPI device driver support
+
 Disable the PMBUS PMIC
+
 * Device Drivers->Hardware Monitoring support->PMBus support->Maxim MAX20751’
+
 Enable the PHY settings
+
 * Device Drivers->PHY Subsystem’
 * Device Drivers->PHY Subsystem->Xilinx ZynqMP PHY driver’
+
 Disable the PCI settings
+
 * Bus Support->PCI support’ This needs to be disabled for this version
+
 Enable sound related settings:
+
 * Device Drivers->Sound card support’
 * Device Drivers->Sound card support->Advanced Linux Sound Architecture’ enabling ALSA support
 * Kernel hacking > Tracers > Kernel Function Tracer
