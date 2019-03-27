@@ -67,7 +67,7 @@ This generates a Hardware Platform project, FSBL project, App project, and a BOO
 1. Create a folder wherever you want.
 2. Copy the generated .hdf file in it.
 3. Assumming Petalinux is installed, and the current directory is the created previously: 
-+ `petalinux-create --type project --template zynq --name FM191_kernel` 
++ `petalinux-create --type project --template zynqMP --name FM191_kernel` 
 + `cd FM191_kernel && mv ../*.hdf .`
 + `petalinux-config --get-hw-description -p .`
 + Go to Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> set "image storage media" option to "primary sd"
