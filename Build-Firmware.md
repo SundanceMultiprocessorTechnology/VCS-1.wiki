@@ -35,14 +35,10 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 * .c file with the standalone application code.
 * .bif to specify boot file generation paths.
 
-NOTE: The host PC used to define these steps is using Ubuntu 18.04.
-
-# Building the firmware and generating standalone tests
-
-## Steps:
-1. Copy boad files to the Petalinux, Vivado and SDK board folders:
-
-2017.4 version:
+## NOTES: 
+* The host PC used to define these steps is using Ubuntu 18.04.
+* Place the [Sundace Board Files](https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles) in the following paths:
+2017.4:
 
 > Xilinx/Vivado/2017.4/data/boards/board_files/
 
@@ -50,7 +46,7 @@ NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 
 > Petalinux/tools/hsm/data/boards/board_files/
 
-2018.3 version:
+2018.3:
 
 > Xilinx/Vivado/2018.3/data/boards/board_files/
 
@@ -58,21 +54,24 @@ NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 
 > Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/
 
-2. Create a folder and extract inside the corresponding repository "ZXXXX".
-3. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM191_ZXXXX.tcl".
+# Building the firmware and generating standalone tests
+
+## Steps:
+1. Create a folder and extract inside the corresponding repository "ZXXXX".
+2. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM191_ZXXXX.tcl".
 
 This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
 
-4. Run "FM191_ZXXXX_BIF.sh". 
+3. Run "FM191_ZXXXX_BIF.sh". 
 * `source <project_path>/FM191_ZXXXX_BIF.sh`
 You might require to change the installation path in this line of the script:
 _source /home/Xilinx/SDK/2018.3/settings64.sh_
 
 This generates a .bif file, and launches SDK in batch mode.
 
-5. Having SDK launched in batch mode:
+4. Having SDK launched in batch mode:
 * `source <project_path>/FM191_ZXXXX.sh`
 
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
