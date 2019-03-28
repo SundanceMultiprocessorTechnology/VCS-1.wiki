@@ -41,7 +41,8 @@ NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 
 ## Steps:
 1. Copy boad files to the Petalinux, Vivado and SDK board folders:
-2017.4:
+
+2017.4 version:
 
 > Xilinx/Vivado/2017.4/data/boards/board_files/
 
@@ -49,7 +50,7 @@ NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 
 > Petalinux/tools/hsm/data/boards/board_files/
 
-2018.3:
+2018.3 version:
 
 > Xilinx/Vivado/2018.3/data/boards/board_files/
 
