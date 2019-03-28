@@ -41,8 +41,8 @@ NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 
 ## Steps:
 1. Place the board files inside:
-* .../Xilinx/Vivado/2017.4/data/boards/board_files/
-* .../Xilinx/SDK/2017.4/data/boards/board_files/
+* .../Xilinx/Vivado/201X.X/data/boards/board_files/
+* .../Xilinx/SDK/201X.X/data/boards/board_files/
 * .../Petalinux/tools/hsm/data/boards/board_files/ (for 17.4) 
 * .../Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/ (for 18.3)
 2. Create a folder and extract inside the corresponding repository "ZXXXX".
