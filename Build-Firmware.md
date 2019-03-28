@@ -96,6 +96,12 @@ $ petalinux-config --get-hw-description -p .
 
 > Image Packaging Configurations -> Root filesystem type -> SD card
 
+> DTG Settings > Kernel Bootargs > [ ] generate boot args automatically
+
+Set following kernel bootargs
+
+> earlycon clk_ignore_unused earlyprintk root=/dev/mmcblk0p2 rw rootwait cma=1024M
+
 Save the configuration and exit
 ```
 $ petalinux-config -c kernel
