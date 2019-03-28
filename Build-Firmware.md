@@ -38,6 +38,7 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 ## NOTES: 
 * The host PC used to define these steps is using Ubuntu 18.04.
 * Place the [Sundace Board Files](https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles) in the following paths:
+
 2017.4:
 
 > Xilinx/Vivado/2017.4/data/boards/board_files/
