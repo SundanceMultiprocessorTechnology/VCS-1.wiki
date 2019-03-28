@@ -86,13 +86,20 @@ This generates a Hardware Platform project, FSBL project, App project, and a BOO
 3. Assumming Petalinux is installed, and the current directory is the created previously: 
 + `petalinux-create --type project --template zynqMP --name FM191_kernel` 
 + `cd FM191_kernel && mv ../*.hdf .`
-+ `petalinux-config --get-hw-description -p .`
-+ Go to Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> set "image storage media" option to "primary sd"
-+ Go to Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> kernel image settings -> set "image storage media" option to "primary sd"
-+ Go to Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> dtb image settings -> set "image storage media" option to "primary sd"
-+ Go to Image Packaging Configurations and set "Root filesystem type" option to "SD card"
-+ Save the configuration and exit
-+ `petalinux-config -c kernel`
+```
+$ petalinux-config --get-hw-description -p .
+```
+
+> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary sd
+
+> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> dtb image settings -> image storage media -> primary sd
+
+> Image Packaging Configurations -> Root filesystem type -> SD card
+
+Save the configuration and exit
+```
+$ petalinux-config -c kernel
+```
 
 NOTE: if at this step, this error happens:
 
