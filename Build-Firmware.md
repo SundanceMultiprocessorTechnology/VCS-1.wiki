@@ -40,11 +40,19 @@ NOTE: The host PC used to define these steps is using Ubuntu 18.04.
 # Building the firmware and generating standalone tests
 
 ## Steps:
-1. Place the board files inside:
-* .../Xilinx/Vivado/201X.X/data/boards/board_files/
-* .../Xilinx/SDK/201X.X/data/boards/board_files/
-* .../Petalinux/tools/hsm/data/boards/board_files/ (for 17.4) 
-* .../Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/ (for 18.3)
+1. Copy boad files to the Petalinux, Vivado and SDK board folders:
+2017.4:
+
+> Xilinx/Vivado/2017.4/data/boards/board_files/
+> Xilinx/SDK/2017.4/data/boards/board_files/
+> Petalinux/tools/hsm/data/boards/board_files/
+
+2018.3:
+
+> Xilinx/Vivado/2018.3/data/boards/board_files/
+> Xilinx/SDK/2018.3/data/boards/board_files/
+> Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/ (for 18.3)
+
 2. Create a folder and extract inside the corresponding repository "ZXXXX".
 3. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM191_ZXXXX.tcl".
 
