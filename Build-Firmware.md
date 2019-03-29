@@ -107,7 +107,7 @@ Save the configuration and exit
 $ petalinux-config -c kernel
 ```
 
-NOTE: if at this step, this error happens:
+**NOTE 1 (seen in Petalinux 17.4): if at this step, this error happens:**
 
     INFO] bitbake virtual/kernel -c menuconfig
     ERROR:  OE-core's config sanity checker detected a potential misconfiguration.
@@ -129,8 +129,8 @@ except locale.Error:
     raise_sanity_error("You system needs to support the en_US.UTF-8 locale.", d)
 ```
 
-NOTE: if at this step, Menuconfig gets stuck at 99%, try to apply this fix:
-https://www.xilinx.com/support/answers/71814.html
+**NOTE 2 (seen in Petalinux 18.3): if at this step, Menuconfig gets stuck at 99%, try to apply this fix:**
+* https://www.xilinx.com/support/answers/71814.html
 
 Disable initramfs in kernel configuration GUI at 
 
