@@ -128,6 +128,10 @@ try:
 except locale.Error:
     raise_sanity_error("You system needs to support the en_US.UTF-8 locale.", d)
 ```
+
+NOTE: if at this step, Menuconfig gets stuck at 99%, try to apply this fix:
+https://www.xilinx.com/support/answers/71814.html
+
 Disable initramfs in kernel configuration GUI at 
 
 * General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support’
