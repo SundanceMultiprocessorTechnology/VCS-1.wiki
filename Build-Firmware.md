@@ -145,7 +145,7 @@ Following settings are required to enable Input device, multimedia and USB relat
 * Device Drivers->Multimedia support->Media USB Adapters->USB Video Class (UVC)
 * Device Drivers->Multimedia support->Cameras/video grabbers support’
 * Device Drivers->Multimedia support->V4L platform devices
-* Device Drivers->USB support and enable all required classes
+* Device Drivers->USB support -> USB Wireless Device Management support
 * Device Drivers->HID support->Generic HID driver
 * Device Drivers->HID support->USB HID support->USB HID transport layer
 * Device Drivers -> SPI support -> User mode SPI device driver support
