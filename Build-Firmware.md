@@ -77,6 +77,8 @@ This generates a .bif file, and launches SDK in batch mode.
 
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
 
+_NOTE: The procedure for creating a project based on FM191-RU and FM191-RU (RPI) -which provides RPI GPIO pinout interfaces- is the same._
+
 # Generating the kernel
 
 ## Steps:
