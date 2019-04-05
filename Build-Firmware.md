@@ -178,8 +178,23 @@ Enable sound related settings:
 /include/ "system-conf.dtsi"
 / {
 chosen{
- bootargs = "console=ttyPS0,115200 earlyprintk root=/dev/mmcblk1p2 rw rootwait uio_pdrv_genirq.of_id=generic-uio";
+ bootargs = "earlycon clk_ignore_unused console=ttyPS0,115200 earlyprintk root=/dev/mmcblk1p2 rw rootwait uio_pdrv_genirq.of_id=generic-uio";
  };
+
+ memory {    // Reduce memory for framebuffers
+        device_type = "memory";
+        reg = <0x0 0x0 0x0 0x3FC00000>;  // Reduce memory for 1GB assembly variant
+    };
+
+
+    framebuffer0: framebuffer@0x3FC00000 {      // HDMI out
+        compatible = "simple-framebuffer";
+        reg = <0x0 0x3FC00000 0x0 (1280 * 720 * 4)>;    // 720p
+        width = <1280>;                         // 720p
+        height = <720>;                         // 720p
+        stride = <(1280 * 4)>;                  // 720p
+        format = "a8b8g8r8";
+    };
 };
 
 &IOs {
@@ -205,19 +220,74 @@ chosen{
  };
 };
 
-usb_phy0: phy0 {
- compatible = "ulpi-phy";
- #phy-cells = <0>;
- reg = <0xe0002000 0x1000>;
- view-port = <0x170>;
- drv-vbus;
+&usb0 {
+  status = "okay";
 };
 
-&usb0 {
+&sata {
+  status = "okay";
+};
+
+&dwc3_0 {
+    status = "okay";
+    dr_mode = "host";
+};
+
+&sdhci1 {
+ disable-wp;
+ no-1-8-v;
+};
+
+&smmu {
+  status ="okay";
+};
+
+&FMC_I2C {
+  m24c04@50 {
+  compatible = "at,24c04"; 
+  reg = <0x50>;
+ };
+};
+
+&axi_vdma_0 {
+   status = "okay";
+};
+
+&fclk0 {
+  status = "okay";
+};
+
+&fclk1 {
+  status = "okay";
+};
+
+
+&i2c1 {
  status = "okay";
- dr_mode = "host";
- usb-phy = <&usb_phy0>;
-}; 
+ adv7511@39 {
+  compatible = "adi,adv7511"; 
+  reg = <0x39>;
+
+ adi,input-depth = <8>;
+ adi,input-colorspace = "yuv422";
+ adi,input-clock = "1x";
+ adi,input-style = <1>;
+ adi,input-justification = "evenly";
+
+};
+};
+
+/* ETH PHY */
+&gem3 {
+ 
+    status = "okay";
+  ethernet_phy0: ethernet-phy@0 {
+        compatible = "marvell,88e1510";
+        device_type = "ethernet-phy";
+            reg = <1>;
+    };
+};
+
 
 ```
 + Go to ./FM191_kernel/project-spec/meta-user/recipes-kernel/linux/linux-xlnx
