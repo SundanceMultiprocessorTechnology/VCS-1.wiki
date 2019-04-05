@@ -138,6 +138,7 @@ Disable initramfs in kernel configuration GUI at
 
 * General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support’
 * Device Drivers -> Userspace I/O drivers -> Userspace I/O platform driver with generic IRQ handling -> set it as \<*\> 
+* Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
 
 Following settings are required to enable Input device, multimedia and USB related settings
 
