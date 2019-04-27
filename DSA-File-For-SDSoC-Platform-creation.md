@@ -1,6 +1,20 @@
 # Device Software Archive
 
+# Requirements
+
+## Documentation
+*
+
+## Software
+*
+
+## Hardware 
+*
+
 # DSA file Creation
+## Introduction
+
+## Steps
 Open the platform that you need to create in the DSA handoff file for in vivado and run the following tcl scripts 
 'open_bd_design {/home/fatima/work/FM191_ZU4CG.xpr/FM191_ZU4CG/FM191_ZU4CG.srcs/sources_1/bd/design_1/design_1.bd}
 
