@@ -1,5 +1,3 @@
-# Device Software Archive
-
 # Requirements
 
 ## Documentation
