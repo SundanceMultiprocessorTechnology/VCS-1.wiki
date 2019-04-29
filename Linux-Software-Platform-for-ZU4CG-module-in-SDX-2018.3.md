@@ -1,3 +1,16 @@
+# Requirements
+
+## Documentation
+*
+
+## Software
+*
+
+## Hardware 
+*
+
+# Introduction
+
 The SDX 2018.3  has a bug which will not let one create a linux platform component from its GUI Tools and one has to use the XSCT terminal in SDX 2018.3  to create the component. Following are the commands to create the linux component.
 
 
