@@ -1,7 +1,7 @@
 # Requirements
 
 ## Documentation
-*
+* For details on creating a software component for an SDSoC platfrom please refer to [Creating the Platform Software Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/software-platform-data-creation-smf1504034369902.html#hru1547596210376)
 
 ## Software
 * Xilinx SDX 2018.3
