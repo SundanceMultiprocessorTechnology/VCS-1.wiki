@@ -4,7 +4,7 @@
 *
 
 ## Software
-*
+* Xilinx SDX 2018.3
 
 ## Hardware 
 *
