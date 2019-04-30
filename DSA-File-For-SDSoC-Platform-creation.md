@@ -125,7 +125,58 @@ Argument Description
             MIG: An AXI slave connected to a MIG memory controller. The default is MIG.
         sptag ID: (Optional) A user-defined ID that should start with an alphabetic character. The ID is case-sensitive. The system port tag (sptag) is a symbolic identifier that represents a class of platform port connections, e.g., S_AXI_HP, S_AXI_ACP, M_AXI_GP. Multiple block design platform ports can share the same sptag.
 
->> Note : Keeping in mind we can only use the AXI slave and master ports which are unused in the design.
+###  Note : Keeping in mind we can only use the AXI slave and master ports which are unused in the design.
+
+### Declaring Clocks
+
+You can export any clock source with the platform, but for each clock you must also export synchronized reset signals using a Processor System Reset IP block in the platform. The PFM.CLOCK property can be set on a BD cell, external port, or external interface.
+
+The Tcl command for setting the PFM.CLOCK property is:
+
+set_property PFM.CLOCK { <port_name> {parameters} \
+<port2> {parameters} ...} [get_bd_cells <cell_name>]
+
+### For our board design TCL scripts for Clock Interfaces is as follows
+set_property PFM.CLOCK {pl_clk0 {id "2" is_default "true" proc_sys_reset "/rst_ps8_0_100M"} pl_clk1 {id "3" is_default "false" proc_sys_reset "/proc_sys_reset_0"}} [get_bd_cells /zynq_ultra_ps_e_0]
+  
+Argument Description
+
+    Port_name: Clock port name.
+    Parameters:
+
+        id <value>: Clock ID is a user-defined value that must be a unique non-negative integer.
+
+        is_default <value>: Specify "true" if this is the default clock, "false" otherwise. The default is "false."
+
+        proc_sys_reset <value>: This name/value pair specifies the corresponding proc_sys_reset block instance for synchronized reset signals connected to the clock port.
+
+### IMPORTANT: Every platform must declare one default clock with the is_default parameter set to "true" for the SDSoC environment to use when no explicit clock has been specified. 
+
+* A few other tcl commands to set up the details of the dsa file 
+
+set_property dsa.vendor {sundance} [current_project]
+
+set_property dsa.board_id {lib} [current_project]
+
+set_property dsa.version {1.0} [current_project]
+
+set_property dsa.name {design_1.dsa} [current_project]
+
+### Important the DSA file name should be the same as your board design name.
+
+* Re-generate the bit file for the design and export the hdf file and bit file.
+
+now run the following command to generate the dsa file 
+write_dsa -include_bit -force design_1.dsa
+### Remember the dsa file will be generated in the directory where you are running vivado from if you want to generate the DSA file in a separate directory please provide the full path name before the design_1.dsa name so for example 
+write_dsa -include_bit -force /home/work/zu4cg/design_1.dsa
+
+Now validate the DSA file by running following command 
+validate_dsa design_1.dsa -verbose
+
+If no errors your DSA file is generated for the Vivado SDx and can be used to create a software platform.
+ 
+
 
 
 
