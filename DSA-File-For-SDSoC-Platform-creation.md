@@ -73,6 +73,23 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 * Platform interrupt inputs must be exported by a Concat (xlconcat) IP connected to the Processing System 7 IP IRQ_F2P port. IP blocks within a platform can use some of the sixteen available fabric interrupts, but must use the least significant bits of the IRQ_F2P port without gaps.
 
 ## Steps
+Following are the TCL commands to create the DSA file if one wants to use the Vivado GUI to create the DSA file please refer [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html) 
+
+Open the platform that you need to create in the DSA handoff file for in vivado and run the following tcl scripts 
+'open_bd_design {./FM191_ZU4CG.xpr/FM191_ZU4CG/FM191_ZU4CG.srcs/sources_1/bd/design_1/design_1.bd}
+
+* The Platform Identification property (PFM_NAME) must be set in the hardware design to define the Vendor, Library, Name, and Version (VLNV) of the platform.
+
+> set_property PFM_NAME {sundance:lib:zu4cg:1.0}  [get_files design.bd]
+Where:
+    string is defined in the standard VLNV format, for example:
+    sundance:lib:zu4cg:1.0
+    design.bd specifies the file name of the block design.
+
+### TIP: PFM_NAME can also be specified in simple form with just the Name from the VLNV form. The Vendor, Library, and Version fields will be populated with default values: vendor, lib, and 1.0.
+Example:
+> set_property PFM_NAME zcu102 [get_files zcu102.bd]
+This results in the PFM_NAME: vendor:library:zcu102:1.0.
 
 Open the platform that you need to create in the DSA handoff file for in vivado and run the following tcl scripts 
 'open_bd_design {/home/fatima/work/FM191_ZU4CG.xpr/FM191_ZU4CG/FM191_ZU4CG.srcs/sources_1/bd/design_1/design_1.bd}
