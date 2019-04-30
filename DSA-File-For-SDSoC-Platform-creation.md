@@ -93,3 +93,39 @@ Example:
 
    This results in the PFM_NAME: vendor:library:zcu102:1.0.
 
+### Configuring Platform Interface Properties
+
+The Platform Interfaces are defined using the four PFM properties described below. They can be defined manually in the Tcl Console, or by a Tcl script for the design.
+
+The Platform Interfaces Tcl APIs are:
+
+### Declaring AXI Ports
+
+The Tcl command for setting the PFM.AXI_PORT property is:
+
+set_property PFM.AXI_PORT { <port_name> {parameters} \
+<port2> {parameters} ...} [get_bd_cells <cell_name>]
+
+### For our board design TCL scripts for AXI Interfaces are as follows  
+set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
+
+set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
+
+set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
+
+Argument Description
+
+    Port_name: AXI port name.
+    Parameters:
+        memport type: Corresponding memory interface port type. Valid type values include:
+            M_AXI_GP: A general-purpose AXI master port
+            S_AXI_HP: A high-performance AXI slave port
+            S_AXI_ACP: An accelerator coherent slave port
+            S_AXI_HPC: A high-performance accelerator coherent slave port
+            MIG: An AXI slave connected to a MIG memory controller. The default is MIG.
+        sptag ID: (Optional) A user-defined ID that should start with an alphabetic character. The ID is case-sensitive. The system port tag (sptag) is a symbolic identifier that represents a class of platform port connections, e.g., S_AXI_HP, S_AXI_ACP, M_AXI_GP. Multiple block design platform ports can share the same sptag.
+
+>> Note : Keeping in mind we can only use the AXI slave and master ports which are unused in the design.
+
+
+
