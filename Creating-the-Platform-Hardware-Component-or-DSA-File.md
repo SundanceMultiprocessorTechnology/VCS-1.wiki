@@ -1,65 +1,42 @@
 # Requirements
 
 ## Documentation
-* The steps explained in order to create the DSA file can be used for any other
-platforms, changing the paths and names specified. For more detailed information
-about platforms and libraries, check these documents from Xilinx: UG1146 and
-UG1236 or can be found on the following webpage [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html)
+* [UG1146](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1146-sdsoc-platform-development.pdf)
+* [UG1236](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1236-sdsoc-platform-tutorial.pdf)
+* [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html)
+* [Build firmware guide](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 
 ## Software
- ###  NOTES: This repository assumes the user has the corresponding license for Vivado 17.4/18.3, and installed Petalinux 17.4/18.3 and SDx/SDK 2017.4/2018.3
-
-* The host PC used to define these steps is using Ubuntu 18.04.
-* Place the [Sundace Board Files](https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles) in the following paths:
+ * Vivado 17.4/18.3
+ * Petalinux 17.4/18.3
+ * SDx/SDK 17.4/18.3
+ * Ubuntu 16.04/18.04
+ * Place the Sundance Board Files in the following paths:
 
 2017.4:
 
-> Xilinx/Vivado/2017.4/data/boards/board_files/
-
-> Xilinx/SDK/2017.4/data/boards/board_files/
-
-> Petalinux/tools/hsm/data/boards/board_files/
+>     Xilinx/Vivado/2017.4/data/boards/board_files/
+>     Xilinx/SDK/2017.4/data/boards/board_files/
+>     Petalinux/tools/hsm/data/boards/board_files/
 
 2018.3:
 
-> Xilinx/Vivado/2018.3/data/boards/board_files/
+>     Xilinx/Vivado/2018.3/data/boards/board_files/
+>     Xilinx/SDK/2018.3/data/boards/board_files/
+>     Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/
 
-> Xilinx/SDK/2018.3/data/boards/board_files/
-
-> Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/
-
-# Building the firmware and generating standalone tests
-## Hardware 
-The VCS-1 kit is comprised of:
-
-* EMC2-DP, a carrier board, compatible with different SoMs. 
-https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
-Currently, software support is given for the following SoMs:
-
-+ TE0715-30 (Zynq 7000 Z7030) 
-https://www.sundance.technology/som-cariers/pc104-boards/emc2-z7030/
-+ TE0820-3EG (Zynq Ultrascale+ ZU3EG) 
-https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu3eg/
-+ TE0820-4EV (Zynq Ultrascale+ ZU4EV) 
-https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4ev/
-+ TE0820-4CG (Zynq Ultrascale+ ZU4CG) 
-https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4cg/
-* FM191-RU V1, FMC module
-https://www.sundance.technology/system-on-modules-som/fmc-modules/adc-dac-fmc-modules/fm191/
-
-# DSA file Creation
-## Introduction
-The Hardware Component of a Platform captures the logical and physical interfaces to the hardware functions accelerated through the SDx™ environment. A DSA file or the hardware component of the SDSoC platform is the hardware hand-off file given from Xilinx Vivado tool to the Xilinx SDx tool to create an SDSoC platform to create either a Standalone (bare-metal) or Linux application on the MPSoC hardware. 
-
-# Prerequisites
-Build the firmware for the hardware design following the documentation available 
+* Build the firmware for the hardware design following the documentation available 
 1. Create a folder and extract inside the corresponding repository "ZXXXX".
 2. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM191_ZXXXX.tcl".
 This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
-### There are several rules that the platform hardware design must observe.
->TIP: If the Xilinx design project contains more than one block diagram, one block diagram must have the same name as the hardware platform, and that block diagram is used by the SDx platform project.
+NOTE: There are several rules that the platform hardware design must observe.
+> TIP: If the Xilinx design project contains more than one block diagram, one block diagram must have the same name as the hardware platform, and that block diagram is used by the SDx platform project.
+
+# DSA file Creation
+## Introduction
+The Hardware Component of a Platform captures the logical and physical interfaces to the hardware functions accelerated through the SDx™ environment. A DSA file or the hardware component of the SDSoC platform is the hardware hand-off file given from Xilinx Vivado tool to the Xilinx SDx tool to create an SDSoC platform to create either a Standalone (bare-metal) or Linux application on the MPSoC hardware. 
 
 * Every IP used in the platform design that is not part of the standard Vivado IP catalog must be local to the Vivado Design Suite project. References to external IP repository paths are not supported by the write_dsa command.
 * Every hardware platform design must contain a Processing System IP block from the Xilinx IP catalog.
