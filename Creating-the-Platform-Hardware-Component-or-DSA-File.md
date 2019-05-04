@@ -5,6 +5,7 @@
 * [UG1236](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1236-sdsoc-platform-tutorial.pdf)
 * [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html)
 * [Build firmware guide](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
+* [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html) 
 
 ## Software
  * Vivado 17.4/18.3
@@ -53,22 +54,21 @@ The Hardware Component of a Platform captures the logical and physical interface
 Following are the TCL commands to create the DSA file if one wants to use the Vivado GUI to create the DSA file please refer [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html) 
 
 Open the platform that you need to create in the DSA handoff file for in vivado and run the following tcl scripts 
-'open_bd_design {./FM191_ZU4CG.xpr/FM191_ZU4CG/FM191_ZU4CG.srcs/sources_1/bd/design_1/design_1.bd}
+'open_bd_design {./FM191_ZU4CG.xpr/FM191_ZU4CG/FM191_ZU4CG.srcs/sources_1/bd/design_1/design_1.bd}'
 
 * The Platform Identification property (PFM_NAME) must be set in the hardware design to define the Vendor, Library, Name, and Version (VLNV) of the platform.
 
-> set_property PFM_NAME {sundance:lib:zu4cg:1.0}  [get_files design.bd]
+' set_property PFM_NAME {sundance:lib:zu4cg:1.0} [get_files design.bd]'
 
 Where:  
-  string is defined in the standard VLNV format, for example: sundance:lib:zu4cg:1.0 <br/>
-  and design.bd specifies the file name of the block design.<br/>
+  the string is defined in the standard VLNV format, for example: 'sundance:lib:zu4cg:1.0' and design.bd specifies the file name of the block design.
 
->TIP: PFM_NAME can also be specified in simple form with just the Name from the VLNV form. The Vendor, Library, and Version fields will be populated with default values: vendor, lib, and 1.0.\
+>TIP: PFM_NAME can also be specified in a simple form with just the Name from the VLNV form. The Vendor, Library, and Version fields will be populated with default values: vendor, lib, and 1.0.\
 
 Example: 
-> set_property PFM_NAME zcu102 [get_files zcu102.bd]\
+'set_property PFM_NAME zcu102 [get_files zcu102.bd]\'
 
-   This results in the PFM_NAME: vendor:library:zcu102:1.0.
+This results in the PFM_NAME: 'vendor:library:zcu102:1.0'.
 
 ### Configuring Platform Interface Properties
 
@@ -79,41 +79,44 @@ The Platform Interfaces Tcl APIs are:
 ### Declaring AXI Ports
 
 The Tcl command for setting the PFM.AXI_PORT property is:
-
+'''
 set_property PFM.AXI_PORT { <port_name> {parameters} \
 <port2> {parameters} ...} [get_bd_cells <cell_name>]
-
+'''
 ### For our board design TCL scripts for AXI Interfaces are as follows  
+'''
 set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
-
 set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
-
 set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
 
 Argument Description
+Port_name: AXI port name.
 
-    Port_name: AXI port name.
-    Parameters:
+Parameters
         memport type: Corresponding memory interface port type. Valid type values include:
             M_AXI_GP: A general-purpose AXI master port
             S_AXI_HP: A high-performance AXI slave port
             S_AXI_ACP: An accelerator coherent slave port
             S_AXI_HPC: A high-performance accelerator coherent slave port
             MIG: An AXI slave connected to a MIG memory controller. The default is MIG.
-        sptag ID: (Optional) A user-defined ID that should start with an alphabetic character. The ID is case-sensitive. The system port tag (sptag) is a symbolic identifier that represents a class of platform port connections, e.g., S_AXI_HP, S_AXI_ACP, M_AXI_GP. Multiple block design platform ports can share the same sptag.
+        sptag ID: (Optional) 
+'''
+A user-defined ID should start with an alphabetic character. The ID is case-sensitive. The system port tag (sptag) is a symbolic identifier that represents a class of platform port connections (e.g. S_AXI_HP, S_AXI_ACP, M_AXI_GP). Multiple block design platform ports can share the same stage.
 
-###  Note : Keeping in mind we can only use the AXI slave and master ports which are unused in the design.
+###  Note: Keeping in mind we can only use the AXI slave and master ports which are unused in the design.
 
 ### Declaring Clocks
 
-You can export any clock source with the platform, but for each clock you must also export synchronized reset signals using a Processor System Reset IP block in the platform. The PFM.CLOCK property can be set on a BD cell, external port, or external interface.
+Onne export any clock source with the platform, but for each clock, one must also export synchronized reset signals using a Processor System Reset IP block in the platform. The PFM.CLOCK property can be set on a BD cell, external port, or external interface.
 
-The Tcl command for setting the PFM.CLOCK property is:
-
+The Tcl command for setting the PFM.CLOCK property is as follows :
+'''
 set_property PFM.CLOCK { <port_name> {parameters} \
 <port2> {parameters} ...} [get_bd_cells <cell_name>]
+'''
 
-### For our board design TCL scripts for Clock Interfaces is as follows
+The TCL script for the target board Clock Interfaces is as follows
+'''
 set_property PFM.CLOCK {pl_clk0 {id "2" is_default "true" proc_sys_reset "/rst_ps8_0_100M"} pl_clk1 {id "3" is_default "false" proc_sys_reset "/proc_sys_reset_0"}} [get_bd_cells /zynq_ultra_ps_e_0]
   
 Argument Description
@@ -126,34 +129,30 @@ Argument Description
         is_default <value>: Specify "true" if this is the default clock, "false" otherwise. The default is "false."
 
         proc_sys_reset <value>: This name/value pair specifies the corresponding proc_sys_reset block instance for synchronized reset signals connected to the clock port.
+'''
 
-### IMPORTANT: Every platform must declare one default clock with the is_default parameter set to "true" for the SDSoC environment to use when no explicit clock has been specified. 
+IMPORTANT: Every platform must declare one default clock with the is_default parameter set to "true" for the SDSoC environment to use when no explicit clock has been specified. 
 
 * A few other tcl commands to set up the details of the dsa file 
-
+'''
 set_property dsa.vendor {sundance} [current_project]
-
 set_property dsa.board_id {lib} [current_project]
-
 set_property dsa.version {1.0} [current_project]
-
 set_property dsa.name {design_1.dsa} [current_project]
-
-### Important the DSA file name should be the same as your board design name.
+'''
+Important the DSA file name should be the same as your board design name.
 
 * Re-generate the bit file for the design and export the hdf file and bit file.
-
-now run the following command to generate the dsa file 
-write_dsa -include_bit -force design_1.dsa
-### Remember the dsa file will be generated in the directory where you are running vivado from if you want to generate the DSA file in a separate directory please provide the full path name before the design_1.dsa name so for example 
-write_dsa -include_bit -force /home/work/zu4cg/design_1.dsa
-
+Run the following command to generate the dsa file 
+'''
+$ write_dsa -include_bit -force design_1.dsa
+'''
+Remember the dsa file will be generated in the directory where you are running vivado from if you want to generate the DSA file in a separate directory please provide the full path name before the 'design_1.dsa' name e.g. 
+'''
+$ write_dsa -include_bit -force $HOME/zu4cg/design_1.dsa
+'''
 Now validate the DSA file by running following command 
-validate_dsa design_1.dsa -verbose
-
+'''
+$ validate_dsa design_1.dsa -verbose
+'''
 If no errors your DSA file is generated for the Vivado SDx and can be used to create a software platform.
- 
-
-
-
-
