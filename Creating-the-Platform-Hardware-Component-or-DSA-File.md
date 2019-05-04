@@ -54,11 +54,11 @@ The Hardware Component of a Platform captures the logical and physical interface
 Following are the TCL commands to create the DSA file if one wants to use the Vivado GUI to create the DSA file please refer [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html) 
 
 Open the platform that you need to create in the DSA handoff file for in vivado and run the following tcl scripts 
-'open_bd_design {./FM191_ZU4CG.xpr/FM191_ZU4CG/FM191_ZU4CG.srcs/sources_1/bd/design_1/design_1.bd}'
+`open_bd_design {./FM191_ZU4CG.xpr/FM191_ZU4CG/FM191_ZU4CG.srcs/sources_1/bd/design_1/design_1.bd}`
 
 * The Platform Identification property (PFM_NAME) must be set in the hardware design to define the Vendor, Library, Name, and Version (VLNV) of the platform.
 
-' set_property PFM_NAME {sundance:lib:zu4cg:1.0} [get_files design.bd]'
+`set_property PFM_NAME {sundance:lib:zu4cg:1.0} [get_files design.bd]`
 
 Where:  
   the string is defined in the standard VLNV format, for example: 'sundance:lib:zu4cg:1.0' and design.bd specifies the file name of the block design.
@@ -66,9 +66,9 @@ Where:
 >TIP: PFM_NAME can also be specified in a simple form with just the Name from the VLNV form. The Vendor, Library, and Version fields will be populated with default values: vendor, lib, and 1.0.\
 
 Example: 
-'set_property PFM_NAME zcu102 [get_files zcu102.bd]\'
+`set_property PFM_NAME zcu102 [get_files zcu102.bd]\`
 
-This results in the PFM_NAME: 'vendor:library:zcu102:1.0'.
+This results in the PFM_NAME: `vendor:library:zcu102:1.0`.
 
 ### Configuring Platform Interface Properties
 
@@ -144,15 +144,15 @@ Important the DSA file name should be the same as your board design name.
 **Re-generate** the bit file for the design and export the hdf file and bit file.
 Run the following command to generate the dsa file 
 
-'''
+```
 $ write_dsa -include_bit -force design_1.dsa
-'''
+```
 Remember the dsa file will be generated in the directory where you are running vivado from if you want to generate the DSA file in a separate directory please provide the full path name before the 'design_1.dsa' name e.g. 
-'''
+```
 $ write_dsa -include_bit -force $HOME/zu4cg/design_1.dsa
-'''
+```
 Now validate the DSA file by running following command 
-'''
+```
 $ validate_dsa design_1.dsa -verbose
-'''
+```
 If no errors your DSA file is generated for the Vivado SDx and can be used to create a software platform.> 
