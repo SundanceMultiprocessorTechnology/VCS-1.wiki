@@ -184,13 +184,16 @@ chosen{
 
  memory {    // Reduce memory for framebuffers
         device_type = "memory";
-        reg = <0x0 0x0 0x0 0x3FC00000>;  // Reduce memory for 1GB assembly variant
+        //reg = <0x0 0x0 0x0 0x3FC00000>;  // Reduce memory for 1GB assembly variant
+        reg = <0x0 0x0 0x0 0x7FC00000>;  // Reduce memory for 2GB assembly variant
     };
 
 
-    framebuffer0: framebuffer@0x3FC00000 {      // HDMI out
+    //framebuffer0: framebuffer@0x3FC00000 {      // HDMI out for 1GB assembly variant
+    framebuffer0: framebuffer@0x7FC00000 {      // HDMI out for 2GB assembly variant
         compatible = "simple-framebuffer";
-        reg = <0x0 0x3FC00000 0x0 (1280 * 720 * 4)>;    // 720p
+        //reg = <0x0 0x3FC00000 0x0 (1280 * 720 * 4)>;    // 720p for 1GB assembly variant
+        reg = <0x0 0x7FC00000 0x0 (1280 * 720 * 4)>;    // 720p for 2GB assembly variant
         width = <1280>;                         // 720p
         height = <720>;                         // 720p
         stride = <(1280 * 4)>;                  // 720p
@@ -250,10 +253,6 @@ chosen{
  };
 };
 
-&axi_vdma_0 {
-   status = "okay";
-};
-
 &fclk0 {
   status = "okay";
 };
@@ -282,11 +281,23 @@ chosen{
 &gem3 {
  
     status = "okay";
-  ethernet_phy0: ethernet-phy@0 {
+  ethernet_phy0: ethernet-phy@1 {
         compatible = "marvell,88e1510";
         device_type = "ethernet-phy";
             reg = <1>;
     };
+};
+
+&tpg {
+ status = "disabled";
+};
+
+&axi_vdma_0 {
+ status = "disabled";
+};
+
+&v_tc_0 {
+ status = "disabled";
 };
 
 
