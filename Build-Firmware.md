@@ -174,6 +174,7 @@ Enable sound related settings:
 
 + Save the configuration and exit
 + Go to .../FM191_kernel/project-spec/meta-user/recipes-bsp/device-tree/files/ and modify the file "system-conf.dtsi", copying this content and save:
+**Note**: If using 1GB instead of 2GB of DDR, uncomment the lines for 1GB assembly variant and comment the lines for 2GB assembly variant
 
 ```
 /include/ "system-conf.dtsi"
@@ -305,7 +306,7 @@ chosen{
 + Go to ./FM191_kernel/project-spec/meta-user/recipes-kernel/linux/linux-xlnx
 + Create the file "0001-spi-mod.patch" and copy the following inside:
 
-
+2017.4:
 ```
 From 01dffe11abd79b6813e157c47c7d9c0bb0d9fc17 Mon Sep 17 00:00:00 2001
 From: OpenEmbedded <oe.patch@oe>
@@ -370,6 +371,8 @@ index 2e05046f866b..d780491b8013 100644
 2.17.1
 
 ```
+
+
 + Go to ./FM191_kernel/Projects/FM191_2/plnx_FM191/project-spec/meta-user/recipes-kernel/linux
 + Edit the file linux-xlnx_%.bbappend by adding the file you just created:
 
@@ -379,6 +382,58 @@ SRC_URI += "file://user_2018-08-29-12-34-00.cfg \
             "
 
 FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
+```
+2018.3:
+```
+From 8f56faf9275bb6926ed7294d47e789a4bf10cf31 Mon Sep 17 00:00:00 2001
+From: EmilieWheatley <wheatleyemilie@gmail.com>
+Date: Tue, 2 Apr 2019 12:05:01 +0100
+Subject: [PATCH] This is a spi patch
+
+Signed-off-by: EmilieWheatley <wheatleyemilie@gmail.com>
+---
+ drivers/spi/spi-cadence.c | 3 +++
+ drivers/spi/spidev.c      | 1 +
+ 2 files changed, 4 insertions(+)
+
+diff --git a/drivers/spi/spi-cadence.c b/drivers/spi/spi-cadence.c
+index 7c88f74f7f47..64847bca911d 100644
+--- a/drivers/spi/spi-cadence.c
++++ b/drivers/spi/spi-cadence.c
+@@ -59,6 +59,7 @@
+ #define CDNS_SPI_CR_DEFAULT	(CDNS_SPI_CR_MSTREN | \
+ 					CDNS_SPI_CR_SSCTRL | \
+ 					CDNS_SPI_CR_SSFORCE | \
+++					CDNS_SPI_CR_PERI_SEL| \
+ 					CDNS_SPI_CR_BAUD_DIV_4)
+ 
+ /*
+@@ -200,7 +201,9 @@ static void cdns_spi_chipselect(struct spi_device *spi, bool is_high)
+ 				     CDNS_SPI_CR_SSCTRL;
+ 	}
+ 
++	cdns_spi_write(xspi, CDNS_SPI_ISR, CDNS_SPI_IXR_ALL);
+ 	cdns_spi_write(xspi, CDNS_SPI_CR, ctrl_reg);
++	cdns_spi_write(xspi, CDNS_SPI_ER, CDNS_SPI_ER_ENABLE);
+ }
+ 
+ /**
+diff --git a/drivers/spi/spidev.c b/drivers/spi/spidev.c
+index cda10719d1d1..4f3779d3aa09 100644
+--- a/drivers/spi/spidev.c
++++ b/drivers/spi/spidev.c
+@@ -669,6 +669,7 @@ static const struct of_device_id spidev_dt_ids[] = {
+ 	{ .compatible = "lineartechnology,ltc2488" },
+ 	{ .compatible = "ge,achc" },
+ 	{ .compatible = "semtech,sx1301" },
++	{ .compatible = "spidev" },
+ 	{},
+ };
+ MODULE_DEVICE_TABLE(of, spidev_dt_ids);
+-- 
+2.17.1
+
+
 ```
 
 + `petalinux-build`
