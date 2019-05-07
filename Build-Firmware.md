@@ -174,7 +174,10 @@ Enable sound related settings:
 
 + Save the configuration and exit
 + Go to .../FM191_kernel/project-spec/meta-user/recipes-bsp/device-tree/files/ and modify the file "system-conf.dtsi", copying this content and save:
+
+
 **Note**: If using 1GB instead of 2GB of DDR, uncomment the lines for 1GB assembly variant and comment the lines for 2GB assembly variant
+
 
 ```
 /include/ "system-conf.dtsi"
@@ -372,18 +375,8 @@ index 2e05046f866b..d780491b8013 100644
 
 ```
 
-
-+ Go to ./FM191_kernel/Projects/FM191_2/plnx_FM191/project-spec/meta-user/recipes-kernel/linux
-+ Edit the file linux-xlnx_%.bbappend by adding the file you just created:
-
-```
-SRC_URI += "file://user_2018-08-29-12-34-00.cfg \
-            file://0001-spi-mod.patch \
-            "
-
-FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
-```
 2018.3:
+
 ```
 From 8f56faf9275bb6926ed7294d47e789a4bf10cf31 Mon Sep 17 00:00:00 2001
 From: EmilieWheatley <wheatleyemilie@gmail.com>
@@ -433,8 +426,19 @@ index cda10719d1d1..4f3779d3aa09 100644
 -- 
 2.17.1
 
+```
+
++ Go to ./FM191_kernel/Projects/FM191_2/plnx_FM191/project-spec/meta-user/recipes-kernel/linux
++ Edit the file linux-xlnx_%.bbappend by adding the file you just created:
 
 ```
+SRC_URI += "file://user_2018-08-29-12-34-00.cfg \
+            file://0001-spi-mod.patch \
+            "
+
+FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
+```
+
 
 + `petalinux-build`
 + `petalinux-package --boot --format BIN --fsbl ./images/linux/zynq_fsbl.elf --fpga ./images/linux/design_1_wrapper.bit --u-boot`
