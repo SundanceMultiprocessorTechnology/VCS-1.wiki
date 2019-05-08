@@ -265,7 +265,6 @@ chosen{
   status = "okay";
 };
 
-
 &i2c1 {
  status = "okay";
  adv7511@39 {
@@ -282,14 +281,34 @@ chosen{
 };
 
 /* ETH PHY */
+&gem0 {
+  status = "disabled";
+};
+
+&gem1 {
+  status = "disabled";
+};
+
+&gem2 {
+  status = "disabled";
+};
+
 &gem3 {
- 
-    status = "okay";
-  ethernet_phy0: ethernet-phy@1 {
-        compatible = "marvell,88e1510";
-        device_type = "ethernet-phy";
-            reg = <1>;
-    };
+  status = "okay";
+  //reg = <0x0 0xff0e0000 0x0 0x1000>;
+  //clock-names = "pclk", "hclk", "tx_clk", "rx_clk";
+  //clocks = <0x3 0x1f 0x3 0x34 0x3 0x30 0x3 0x34>;
+  phy-mode = "rgmii-id";
+  phy-handle = <&ethPhy>;
+  ethPhy:phy@1{
+    reg = <0x1>;
+    ti,rx-internal-delay = <0x8>;
+    ti,tx-internal-delay = <0xa>;
+    ti,fifo-depth = <0x1>;
+    ti,rxctrl-strap-worka;
+    marvell,reg-init = <3 16 0xff00 0x1e 3 17 0xfff0 0x00>;
+  };
+
 };
 
 &tpg {
