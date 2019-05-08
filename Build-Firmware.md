@@ -311,7 +311,7 @@ chosen{
 
 };
 
-&tpg {
+&v_tpg_0 {
  status = "disabled";
 };
 
@@ -460,7 +460,10 @@ FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 
 
 + `petalinux-build`
-+ `petalinux-package --boot --format BIN --fsbl ./images/linux/zynq_fsbl.elf --fpga ./images/linux/design_1_wrapper.bit --u-boot`
++  create the First Stage Bootloader in Xilinx SDK using the source code from here:
+https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/FSBL
++  copy the fsbl.elf you just built in your petalinux project folder under ./images/linux
++ `petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/design_1_wrapper.bit --u-boot`
 
 # Preparing SD Card
 
