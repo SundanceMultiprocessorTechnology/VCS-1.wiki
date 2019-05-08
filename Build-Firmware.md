@@ -448,11 +448,11 @@ index cda10719d1d1..4f3779d3aa09 100644
 ```
 
 + Go to ./FM191_kernel/Projects/FM191_2/plnx_FM191/project-spec/meta-user/recipes-kernel/linux
-+ Edit the file linux-xlnx_%.bbappend by adding the file you just created (in bold below):
++ Edit the file linux-xlnx_%.bbappend by adding the file you just created (file://0001-spi-mod.patch):
 
 ```
 SRC_URI += "file://user_2018-08-29-12-34-00.cfg \
-            **file://0001-spi-mod.patch \**
+            file://0001-spi-mod.patch \
             "
 
 FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
