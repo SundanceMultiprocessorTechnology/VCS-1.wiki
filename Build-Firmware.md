@@ -306,7 +306,7 @@ chosen{
     ti,tx-internal-delay = <0xa>;
     ti,fifo-depth = <0x1>;
     ti,rxctrl-strap-worka;
-    marvell,reg-init = <3 16 0xff00 0x1e 3 17 0xfff0 0x00>;
+    marvell,reg-init = <3 16 0xff00 0x12 3 17 0xfff0 0x00>;
   };
 
 };
