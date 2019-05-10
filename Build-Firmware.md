@@ -424,7 +424,7 @@ index 7c88f74f7f47..64847bca911d 100644
  				     CDNS_SPI_CR_SSCTRL;
  	}
  
-+	cdns_spi_write(xspi, CDNS_SPI_ISR, CDNS_SPI_IXR_ALL);
++	cdns_spi_write(xspi, CDNS_SPI_ER, CDNS_SPI_ER_DISABLE);
  	cdns_spi_write(xspi, CDNS_SPI_CR, ctrl_reg);
 +	cdns_spi_write(xspi, CDNS_SPI_ER, CDNS_SPI_ER_ENABLE);
  }
