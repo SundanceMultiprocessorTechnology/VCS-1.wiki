@@ -466,7 +466,8 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/F
 + `petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/design_1_wrapper.bit --u-boot --pmufw ./images/linux/pmufw.elf`
 
 
-For 2018.3 only:
+**For 2018.3 only:**
+
 You need to load the UIO driver manually:
 + copy the folder from the Petalinux project 
 ./FM191_kernel/build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ 
