@@ -462,7 +462,12 @@ FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 +  create the First Stage Bootloader in Xilinx SDK using the source code from here:
 https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/FSBL
 +  copy the fsbl.elf you just built in your petalinux project folder under ./images/linux
+
+2017.4
 + `petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/design_1_wrapper.bit --u-boot --pmufw ./images/linux/pmufw.elf`
+
+2018.3
++ `petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/system.bit --u-boot --pmufw ./images/linux/pmufw.elf`
 
 
 **For 2018.3 only:**
