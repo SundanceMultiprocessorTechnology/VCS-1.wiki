@@ -172,7 +172,7 @@ Enable sound related settings:
 * Kernel hacking > Tracers > Kernel Function Tracer
 
 + Save the configuration and exit
-+ Go to .../FM191_kernel/project-spec/meta-user/recipes-bsp/device-tree/files/ and modify the file "system-conf.dtsi", copying this content and save:
++ Go to .../FM191_kernel/project-spec/meta-user/recipes-bsp/device-tree/files/ and modify the file "system-user.dtsi", copying this content and save:
 
 
 **Note**: If using 1GB instead of 2GB of DDR, uncomment the lines for 1GB assembly variant and comment the lines for 2GB assembly variant
