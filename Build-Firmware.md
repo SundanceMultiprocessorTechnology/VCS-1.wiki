@@ -159,7 +159,6 @@ Disable the PMBUS PMIC
 
 Enable the PHY settings
 
-* Device Drivers->PHY Subsystem’
 * Device Drivers->PHY Subsystem->Xilinx ZynqMP PHY driver’
 
 Disable the PCI settings
