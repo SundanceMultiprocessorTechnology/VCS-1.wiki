@@ -1,7 +1,14 @@
 
 Requirements
+***
+
 Documentation
-Following the [Build Firmware Page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware) .
+
+***
+Follow the [Build Firmware Page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware) to build the complete petalinux solution for the board.
+
+***
+
 For details on creating a software component for an SDSoC platform please refer to Creating the Linux Platform please follow [Linux Software Platform for ZU4CG module in SDX 2018.3](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Linux-Software-Platform-for-ZU4CG-module-in-SDX-2018.3)
 
 Software
