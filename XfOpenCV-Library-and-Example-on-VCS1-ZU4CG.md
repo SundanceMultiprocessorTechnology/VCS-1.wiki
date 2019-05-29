@@ -46,4 +46,35 @@
          opencv- apps(on) opencv-samples(on)
    
 7. Build the PetaLinux image  with petalinux-build
-         
+8. Build  the Boot.Bin file with the following command you have to cd to the /image/linux folder in the petalinux project 
+   * petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/system.bit --u-boot 
+   --pmufw ./images/linux/pmufw.elf
+9. Once the petalinux project is build create a new folder this folder will be your linux SDSoC platform folder. Copy the files from the petalinux project in the images/linux folder onto the new folder copy the all the files into a subfolder of the new folder name this folder boot. So for example if the name of the new SDSoC platform project is 
+           zu4cg_sdsoc 
+            --- Boot  folder holding files from petalinux images/linux folder.
+            --- Image folder holding only image.ub file from petalinux images/linux folder.
+10. In the boot folder please replace the zynqMP_fsbl.elf file with the one created in step 4.
+11. Make a new file in boot folder called linux.bif open it and copy and save the following to this file
+the_ROM_image:
+
+`{`
+
+`[fsbl_config] a53_x64`
+
+`[bootloader] <sysconfig1/boot/zynqmp_fsbl.elf>`
+
+`[pmufw_image] <sysconfig1/boot/pmufw.elf>`
+
+`[destination_device=pl] <bitstream>`
+
+`[destination_cpu=a53-0, exception_level=el-3, trustzone] <sysconfig1/boot/bl31.elf>`
+
+`[destination_cpu=a53-0, exception_level=el-2] <sysconfig1/boot/u-boot.elf>`
+
+`}`
+
+close the file.
+
+12. Copy the DSA file created in step 3 to the top zu4cg_SDSoC folder.
+13. Now follow the steps listed in [Linux Software Platform for ZU4CG module in SDX 2018.3](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Linux-Software-Platform-for-ZU4CG-module-in-SDX-2018.3) to create the software platform for SDSoC.
+
