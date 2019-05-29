@@ -11,6 +11,7 @@
 * Xilinx SDK 2018.3
 * Xilinx SDX 2018.3
 * Petalinux 2018.3
+* XfopenCV master folder from [xfopencv](https://github.com/Xilinx/xfopencv). Extract or clone this folder.
 
 
 # **Steps To Run The XfOpenCV Library:**
@@ -89,6 +90,8 @@ close the file.
 21. If the library is already present please go ahead and add it to the project by clicking on Xilinx menu and selecting SDx libraries option and adding xfopencv to the present project.
 22. Before building the example one needs to set up the build environment. In the project Navigation folder left click on the project name and select c/c++ build settings. In the window select the Directories category under the SDSCC compiler setting and click the green + button and select workspace in the opened window. Now please select the libs/xfopencv/include under the project name. Add it.
 23. Do the same for SDS++ Compiler Directories settings and the SDS++ Linker Libraries search path.
-24.
+24. Now from the [xfopencv](https://github.com/Xilinx/xfopencv) example folder one can run any example, here we will run the colour detect exercise.
+25. Select the add sources under the present project in SDX and go to the colour detect example in the xfopencv/examples/colordetect and add all files except the make and *.json files to the project also add the im0.jpg file from the data folder to the project.
+26. Add
 
 
