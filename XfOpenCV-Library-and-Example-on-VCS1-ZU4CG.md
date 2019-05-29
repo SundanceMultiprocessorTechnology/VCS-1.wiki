@@ -94,6 +94,7 @@ close the file.
 25. Select the add sources under the present project in SDX and go to the colour detect example in the xfopencv/examples/colordetect and add all files except the make and *.json files to the project also add the im0.jpg file from the data folder to the project.
 26. Add the xfopencv functions for hardware acceleration in the project navigation and inthe present project click on libs/xfopenc/include/imageproc folder go to XF_Colourthresholding.hpp function click it and further click on the option xf here left click on the xF_InRange function and select toggle hw/sw.
 28. Do the same for xf_dilate, xf_erode and xf_RGB2HSV function.
-
+29. Please select active build configration as release and build the project.
+30. Once the project is build without errors copy the contents of _sds/sd_card folder to your sd_card BOOT folder which can be created by following the steps in [Build Firmware Page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware).
 
 
