@@ -77,4 +77,12 @@ close the file.
 
 12. Copy the DSA file created in step 3 to the top zu4cg_SDSoC folder.
 13. Now follow the steps listed in [Linux Software Platform for ZU4CG module in SDX 2018.3](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Linux-Software-Platform-for-ZU4CG-module-in-SDX-2018.3) to create the software platform for SDSoC.
+14. The created platform is in the subfolder output/export and platform_1 or whatever one has named the platform should be here.
+15. Under zu4cg_SDSoC/boot there will be a rootfs.tar.gz file extract the file. 
+16. Open Xilinx SDx to create an  application project on the linux SDSoc platform just created.
+17. In the SDX enviornment slect new - application project and when the gui asks for which platform please click the add new platform or + button on to and add the custom platform in the zu4cg_SDSoC/output/export folder. one just needs to point to the folder containing the platform so in the case of this example the platform_1 folder.
+18.Click next THIS IS AN IMPORTANT STEP in this window SDx ask if one  needs to point to a default rootfs folder and we need to specify this for the xfopencv example to run. Please point to the folder extracted in step 15. 
+19.Click next and choose an empty application project click finish.
+20. 
+
 
