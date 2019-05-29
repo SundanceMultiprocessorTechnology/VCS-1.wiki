@@ -96,5 +96,10 @@ close the file.
 28. Do the same for xf_dilate, xf_erode and xf_RGB2HSV function.
 29. Please select active build configration as release and build the project.
 30. Once the project is build without errors copy the contents of _sds/sd_card folder to your sd_card BOOT folder which can be created by following the steps in [Build Firmware Page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware).
-
+31. The rootfs is made on the rootfs folder again following steps in above mentioned page.
+32. One last thing is to copy a file libsds_lib.so from /Xilinx/SDx/2018.3/target/aarch64-linux/lib to /rootfs/usr/lib
+33. Take the SDcard and plug it into VCS-1 and turn the system on in a serial terminal like putty open a link with the board on ttyUSB0 and speed 115200 when the prompt comes up the password is root.
+34. Mount the BOOT folder to /mnt folder and open it then run the program by typing ./colour_detect.elf im0.jpg.
+35. Once it is finished unmount the Boot folder and shutdown the system.
+36. Plug the sdcard out and in a pc open the SDCARD boot folder one will see the images created by opencv and the other one should be created by xfopencv. 
 
