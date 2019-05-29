@@ -40,7 +40,7 @@
        
           note: The above info is available on Page 85 of [Xilinx UG1146 v 2018.3](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_3/ug1146-sdsoc-platform-development.pdf) 
    
-      ### The last thing is we need to select OPENCV library to be compiled in the rootfs.
+      ### The last thing is needed is to select OPENCV library to be compiled in the rootfs.
         Configure petalinux rootfs:petalinux-config -p <petalinux_project> \-c rootfs
        * Add opencv lib:• Filesystem Packages → libs → opencv → opencv (ON) opencv-dbg(on) opencv-dev(on) 
          opencv- apps(on) opencv-samples(on)
