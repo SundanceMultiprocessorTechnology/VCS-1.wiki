@@ -92,6 +92,8 @@ close the file.
 23. Do the same for SDS++ Compiler Directories settings and the SDS++ Linker Libraries search path.
 24. Now from the [xfopencv](https://github.com/Xilinx/xfopencv) example folder one can run any example, here we will run the colour detect exercise.
 25. Select the add sources under the present project in SDX and go to the colour detect example in the xfopencv/examples/colordetect and add all files except the make and *.json files to the project also add the im0.jpg file from the data folder to the project.
-26. Add
+26. Add the xfopencv functions for hardware acceleration in the project navigation and inthe present project click on libs/xfopenc/include/imageproc folder go to XF_Colourthresholding.hpp function click it and further click on the option xf here left click on the xF_InRange function and select toggle hw/sw.
+28. Do the same for xf_dilate, xf_erode and xf_RGB2HSV function.
+
 
 
