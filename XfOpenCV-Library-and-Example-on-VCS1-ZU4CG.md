@@ -22,10 +22,28 @@
 5. Now go back to the [Build Firmware Page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware) and follow the steps to create a petalinux project but the one difference would be using your DSA file rather than the HDF file to create the petalinux project.
 6. Besides all the steps provided in the above mentioned BUILD FIRMWARE page a few more steps are needed before running the petalinux-build command they are detailed as follows:
 
+     ###  Additional configuration for the kernel with petalinux-config -c kernel command as following
+      * Enable staging drivers:
+        *  Device Drivers → Staging drivers (ON)
+      * Enable APF management driver:
+        *  Device Drivers → Staging drivers → Xilinx APF Accelerator driver(ON)
+      * Enable APF DMA driver:
+        *  Device Drivers → Staging drivers → Xilinx APF Accelerator driver → Xilinx APF DMAengines support (ON)
 
+      ### Configure petalinux rootfs:petalinux-config -p <petalinux_project> \-c rootfs
+       * Add stdc++ libs:• Filesystem Packages → misc → gcc-runtime → libstdc++ (ON)
 
-
-
-
-
-
+      ### Add device tree fragment for APF driver. 
+      * At the bottom of <>/project-spec/meta-user/recipes-bsp/device-tree/files/system-user.dtsi, add the 
+       following entry:
+        /{ xlnk { compatible = "xlnx,xlnk-1.0"; };};
+       
+          note: The above info is available on Page 85 of [Xilinx UG1146 v 2018.3](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_3/ug1146-sdsoc-platform-development.pdf) 
+   
+      ### The last thing is we need to select OPENCV library to be compiled in the rootfs.
+        Configure petalinux rootfs:petalinux-config -p <petalinux_project> \-c rootfs
+       * Add opencv lib:• Filesystem Packages → libs → opencv → opencv (ON) opencv-dbg(on) opencv-dev(on) 
+         opencv- apps(on) opencv-samples(on)
+   
+7. Build the PetaLinux image  with petalinux-build
+         
