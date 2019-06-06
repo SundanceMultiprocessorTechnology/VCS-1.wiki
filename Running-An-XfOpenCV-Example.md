@@ -1,5 +1,8 @@
 # Follow the following steps to tun any XfOpenCv example 
 
+
+After following the steps in [Building An SDx Project To Run XfOpenCV Library](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Building-An-SDx-Project-To-Run-XfOpenCV-Library) we have a project ready to run XfOpenCV examples on.
+
 1. Now from the [xfopencv](https://github.com/Xilinx/xfopencv) example folder one can run any example, here we will run the colour detect program.
 2. Select the add sources under the present project in SDX and go to the colour detect example in the xfopencv/examples/colordetect and add all files except the make and *.json files to the project also add the im0.jpg file from the data folder to the project.
 3. Add the xfopencv functions for hardware acceleration in the project navigation and inthe present project click on libs/xfopenc/include/imageproc folder go to XF_Colourthresholding.hpp function click it and further click on the option xf here left click on the xF_InRange function and select toggle hw/sw.
