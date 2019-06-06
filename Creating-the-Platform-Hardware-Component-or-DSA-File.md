@@ -1,12 +1,21 @@
+# Abstract
+TBC
+
 # Requirements
+## Dependencies
+It is assumed that the user has completed successfully the following tutorials:
+* [Build firmware guide](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 
 ## Documentation
+It is assumed that the user is familiar with the following documentation
 * [UG1146](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1146-sdsoc-platform-development.pdf)
 * [UG1236](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1236-sdsoc-platform-tutorial.pdf)
 * [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html)
-* [Build firmware guide](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 * [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html) 
 
+
+## Hardware
+TBC
 ## Software
  * Vivado 17.4/18.3
  * Petalinux 17.4/18.3
@@ -26,8 +35,12 @@
 >     Xilinx/SDK/2018.3/data/boards/board_files/
 >     Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/
 
-* Build the firmware for the hardware design following the documentation available 
+* Steps
 1. Create a folder and extract inside the corresponding repository "ZXXXX".
+TBC
+```
+$
+```
 2. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM191_ZXXXX.tcl".
 This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
