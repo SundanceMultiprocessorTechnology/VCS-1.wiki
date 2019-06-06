@@ -2,16 +2,15 @@
 TBC
 
 # Requirements
-
-## Documentation
-* [xfopencv](https://github.com/Xilinx/xfopencv
-TBC
-
 ## Dependencies
 It is assumed that the user has successfully completed the following steps:
 * [Build Firmware Page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 * [Linux Software Platform for ZU4CG module in SDX 2018.3](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Linux-Software-Platform-for-ZU4CG-module-in-SDX-2018.3)
 * [Creating the Platform Hardware Component or DSA File](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Creating-the-Platform-Hardware-Component-or-DSA-File)
+
+## Documentation
+* [xfopencv](https://github.com/Xilinx/xfopencv
+TBC
 
 ## Hardware 
 * VCS-1 board
