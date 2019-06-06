@@ -1,15 +1,19 @@
 # Abstract
 TBC
 # Requirements
+
+## Dependencies
+It is assumed that the user has successfully completed the following: 
+* [Building An SDx Project To Run XfOpenCV Library](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Building-An-SDx-Project-To-Run-XfOpenCV-Library) 
+TBC
+
 ### Documentation
+It is assumed that the user is familiar with the following documentation
+* [xfopencv](https://github.com/Xilinx/xfopencv)
 TBC
 
 ### Software
 TBC
-
-### Dependencies
-* [Building An SDx Project To Run XfOpenCV Library](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Building-An-SDx-Project-To-Run-XfOpenCV-Library) 
-* [xfopencv](https://github.com/Xilinx/xfopencv)
 
 ### Hardware
 TBC
