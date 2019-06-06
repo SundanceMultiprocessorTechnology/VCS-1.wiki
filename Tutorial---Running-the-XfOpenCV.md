@@ -23,6 +23,7 @@ TBC
 1. Open a terminal and run the following commands:
 ```
 $ cd <xfopencv folder>
+
 TBC
 ```
 
