@@ -24,6 +24,15 @@ $ docker load --input armv7_vcs-1.tar
 ```
 2. Run the docker container
 ```
-$ docker run -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static --rm -it armv7/vcs-1
+$ docker run -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static --rm -it armv7/vcs-1:rs-ocv-comp
 ```
-3. Enjoy
+3. goto the compiled repositories
+```
+$ su - ubuntu
+```
+> password: temppwd
+```
+$ cd /media/usb1/repositories
+$ ls
+$ cd <target_library>/build
+```
