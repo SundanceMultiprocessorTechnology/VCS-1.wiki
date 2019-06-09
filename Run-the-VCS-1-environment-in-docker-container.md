@@ -19,7 +19,8 @@ Software developers sometimes do not have the target platforms available (e.g. t
 # Procedure
 1. Download the VCS-1 container 
 ```
-$ wget <link>
+$ wget https://files.sundance.solutions/Shared/armv7_vcs-1.tar.xz
+$ xz -d armv7_vcs-1.tar.xz
 $ docker load --input armv7_vcs-1.tar
 ```
 2. Run the docker container
