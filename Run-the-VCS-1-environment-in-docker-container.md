@@ -17,38 +17,31 @@ Software developers sometimes do not have the target platforms available (e.g. t
 * Host PC with at least 8 cores and 16 GB of memory
 
 # Procedure
-1. Download the VCS-1 container 
+1. Meet the dependencies
+```
+$ sudo apt update
+$ sudo apt install apt-transport-https ca-certificates curl software-properties-common cgroupfs-mount qemu-user qemu-user-static -y
+$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+$ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
+$ sudo apt update
+$ sudo apt install docker-ce
+$ sudo addgroup ${USER} docker
+$ su - ${USER}
+```
+2. Download and extract the VCS-1 container 
 ```
 $ wget https://files.sundance.solutions/Shared/armv7_vcs-1.tar.xz
 $ xz -d armv7_vcs-1.tar.xz
-```
-2. check if your user is in the docker group
-```
-$ cat /etc/group | grep docker
-```
-One should see something like `docker:x:999:pedro` if your user is the docker group. In this example one can see that the user pedro is in the group. Goto step 4 if your user is in the group, otherwise goto step 3.
 
-3. Add the user to the docker group
-```
-$ sudo addgroup ${USER} docker
-```
-check that your user is now in the docker group
-```
-$ cat /etc/group | grep docker
-```
-and apply the settings without having to logout
-```
-$ su - ${USER}
-```
-4. Load the container
+3. Load the container
 ```
 $ docker load --input armv7_vcs-1.tar
 ```
-5. Run the docker container
+4. Run the docker container
 ```
 $ docker run -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static --rm -it armv7/vcs-1:rs-ocv-comp
 ```
-6. goto the compiled repositories
+5. goto the compiled repositories
 ```
 $ su - ubuntu
 ```
