@@ -10,6 +10,7 @@ Software developers sometimes do not have the target platforms available (e.g. t
 * [Install docker and Ubuntu 18.04 container](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
 * [Run ARM docker containers on x86 architecture](https://ownyourbits.com/2018/06/27/running-and-building-arm-docker-containers-in-x86/)
 * [docker command reference](https://docs.docker.com/engine/reference/commandline/cli/)
+* [run arm64 architecture](https://github.com/rycus86/docker-arm64v8-alpine-qemu)
 
 # Software
 * Ubuntu 18.04 LTS x86_64
