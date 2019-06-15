@@ -4,6 +4,7 @@ Software developers sometimes do not have the target platforms available (e.g. t
 # Requirements
 ## Dependencies:
 * Ubuntu 18.04 LTS running on the host machine
+* Ubuntu 18.04 LTS running on the docker container [ARMv7, ARMv8]
 
 # Documentation
 * [Install docker and Ubuntu 18.04 container](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
@@ -29,17 +30,33 @@ $ sudo addgroup ${USER} docker
 $ su - ${USER}
 ```
 2. Download and extract the VCS-1 container 
+armv7 image (armhf)
 ```
 $ wget https://files.sundance.solutions/Shared/armv7_vcs-1.tar.xz
 $ xz -d armv7_vcs-1.tar.xz
 ```
+ARMv8 image (arm64)
+```
+$ wget https://files.sundance.solutions/Shared/armv8_vcs-1.tar.xz
+$ xz -d armv8_vcs-1.tar.xz
+```
 3. Load the container
+armv7 image (armhf)
 ```
 $ docker load --input armv7_vcs-1.tar
 ```
 4. Run the docker container
+armv7 image (armhf)
+```
+ARMv8 image (arm64)
 ```
 $ docker run -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static --rm -it armv7/vcs-1:rs-ocv-comp
+```
+ARMv8 image (arm64)
+```
+$ docker load --input armv8_vcs-1.tar
+```
+$ docker run -v /usr/bin/qemu-aarch64-static:/usr/bin/qemu-aarch64-static --rm -it armv8/vcs-1:rs-ocv-comp
 ```
 5. goto the compiled repositories
 ```
