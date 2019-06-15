@@ -37,3 +37,5 @@ $ cd /media/usb1/repositories
 $ ls
 $ cd <target_library>/build
 ```
+
+[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
