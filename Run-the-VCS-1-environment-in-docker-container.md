@@ -21,13 +21,34 @@ Software developers sometimes do not have the target platforms available (e.g. t
 ```
 $ wget https://files.sundance.solutions/Shared/armv7_vcs-1.tar.xz
 $ xz -d armv7_vcs-1.tar.xz
+```
+2. check if your user is in the docker group
+```
+$ cat /etc/group | grep docker
+```
+One should see something like `docker:x:999:pedro` if your user is the docker group. In this example one can see that the user pedro is in the group. Goto step 4 if your user is in the group, otherwise goto step 3.
+
+3. Add the user to the docker group
+```
+$ sudo addgroup ${USER} docker
+```
+check that your user is now in the docker group
+```
+$ cat /etc/group | grep docker
+```
+and apply the settings without having to logout
+```
+$ su - ${USER}
+```
+4. Load the container
+```
 $ docker load --input armv7_vcs-1.tar
 ```
-2. Run the docker container
+5. Run the docker container
 ```
 $ docker run -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static --rm -it armv7/vcs-1:rs-ocv-comp
 ```
-3. goto the compiled repositories
+6. goto the compiled repositories
 ```
 $ su - ubuntu
 ```
