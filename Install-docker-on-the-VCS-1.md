@@ -9,7 +9,7 @@ The Docker Platform is a set of integrated technologies and solutions for buildi
 * [Install docker and Ubuntu 18.04 container](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
 
 # Software
-* Ubuntu 18.04 LTS [armhf, arm64]
+* Ubuntu 18.04 LTS arm64
 
 # Hardware
 * VCS-1
@@ -29,9 +29,9 @@ $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 ```
 Add the Docker repository to APT sources:
 ```
-$ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
+$ sudo add-apt-repository "deb [arch=arm64] https://download.docker.com/linux/ubuntu bionic stable"
 ```
-Update the package database with the Docker packages and add the user to the docker gropup :
+Update the package database with the Docker packages and add the user to the docker group :
 ```
 $ sudo apt update
 $ sudo apt install docker-ce
