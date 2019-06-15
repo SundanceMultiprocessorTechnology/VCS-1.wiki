@@ -32,7 +32,7 @@ $ su - ${USER}
 ```
 $ wget https://files.sundance.solutions/Shared/armv7_vcs-1.tar.xz
 $ xz -d armv7_vcs-1.tar.xz
-
+```
 3. Load the container
 ```
 $ docker load --input armv7_vcs-1.tar
