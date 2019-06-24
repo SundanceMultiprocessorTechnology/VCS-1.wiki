@@ -147,7 +147,9 @@ Following settings are required to enable Input device, multimedia and USB relat
 * Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
 **NOTE** In petalinux 2018.3 these two options can be found in 
 > Device Drivers -> Graphics support -> Frame Buffer Devices ->  Simple Framebuffer
+
 > Device Drivers -> Graphics support -> Xilinx Zynq OpenCL
+
 > Device Drivers -> Graphics support -> ARM Mali Display Processor
 
 * Device Drivers->Input device support->Event interface
