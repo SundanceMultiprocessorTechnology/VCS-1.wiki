@@ -65,8 +65,10 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
 
-3. Run "FM191_ZXXXX_BIF.sh". 
-* `source <project_path>/FM191_ZXXXX_BIF.sh`
+3. source the "FM191_ZXXXX_BIF.sh" in the xsct environment.
+```
+xsct% source <project_path>/FM191_ZXXXX_BIF.sh
+```
 You might require to change the installation path in this line of the script:
 _source /home/Xilinx/SDK/2018.3/settings64.sh_
 
