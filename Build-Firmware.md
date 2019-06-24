@@ -69,7 +69,7 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 ```
 xsct% source <project_path>/FM191_ZXXXX_BIF.sh
 ```
-You might require to change the installation path in this line of the script:
+**NOTE** You might require to change the installation path in this line of the script:
 _source /home/Xilinx/SDK/2018.3/settings64.sh_
 
 This generates a .bif file, and launches SDK in batch mode.
