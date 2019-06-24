@@ -76,7 +76,7 @@ This generates a .bif file, and launches SDK in batch mode.
 
 4. Having SDK launched in batch mode `xcst%` :
 ```
-xcst% source <project_path>/FM191_ZXXXX.sh`
+xsct% source <project_path>/FM191_ZXXXX.sh`
 ```
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
 
