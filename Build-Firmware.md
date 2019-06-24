@@ -67,16 +67,17 @@ This creates the project, it generates the bitstream and exports the .hdf file t
 
 3. source the "FM191_ZXXXX_BIF.sh" in the xsct environment.
 ```
-xsct% source <project_path>/FM191_ZXXXX_BIF.sh
+$ source <project_path>/FM191_ZXXXX_BIF.sh
 ```
 **NOTE** You might require to change the installation path in this line of the script:
 _source /home/Xilinx/SDK/2018.3/settings64.sh_
 
 This generates a .bif file, and launches SDK in batch mode.
 
-4. Having SDK launched in batch mode:
-* `source <project_path>/FM191_ZXXXX.sh`
-
+4. Having SDK launched in batch mode `xcst%` :
+```
+xcst% source <project_path>/FM191_ZXXXX.sh`
+```
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
 
 _NOTE: The procedure for creating a project based on FM191-RU and FM191-RU (RPI) -which provides RPI GPIO pinout interfaces- is the same._
