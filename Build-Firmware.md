@@ -112,7 +112,7 @@ Save the configuration and exit
 $ petalinux-config -c kernel
 ```
 
-**NOTE 1 (seen in Petalinux 17.4): if at this step, this error happens:**
+**NOTE 1 (reported in Petalinux 17.4): if at this step, this error happens:**
 
     INFO] bitbake virtual/kernel -c menuconfig
     ERROR:  OE-core's config sanity checker detected a potential misconfiguration.
@@ -145,9 +145,12 @@ Following settings are required to enable Input device, multimedia and USB relat
 
 * Device Drivers -> Userspace I/O drivers -> Userspace I/O platform driver with generic IRQ handling -> set it as \<*\> 
 * Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
-* Device Drivers->Input device support->Event interface’
-* Device Drivers->Input device support->Keyboards’
-* Device Drivers->Input device support->Mouse interface’
+**NOTE** In petalinux 2018.3 these two options can be found in 
+> Device Drivers -> Graphics support -> Frame Buffer Devices ->  Simple Framebuffer
+> Device Drivers -> Graphics support -> Xilinx Zynq OpenCL
+* Device Drivers->Input device support->Event interface
+* Device Drivers->Input device support->Keyboards
+* Device Drivers->Input device support->Mouse interface
 * Device Drivers->Multimedia support->Media USB Adapters->USB Video Class (UVC)
 * Device Drivers->Multimedia support->Cameras/video grabbers support’
 * Device Drivers->Multimedia support->V4L platform devices
