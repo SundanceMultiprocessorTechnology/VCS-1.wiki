@@ -31,6 +31,7 @@ $ sudo addgroup ${USER} docker
 $ su - ${USER}
 ```
 2. Download and extract the VCS-1 container 
+
 armv7 image (armhf)
 ```
 $ wget https://files.sundance.solutions/Shared/armv7_vcs-1.tar.xz
@@ -42,20 +43,24 @@ $ wget https://files.sundance.solutions/Shared/armv8_vcs-1.tar.xz
 $ xz -d armv8_vcs-1.tar.xz
 ```
 3. Load the container
+
 armv7 image (armhf)
 ```
 $ docker load --input armv7_vcs-1.tar
 ```
-4. Run the docker container
-armv7 image (armhf)
-```
 ARMv8 image (arm64)
+```
+$ docker load --input armv8_vcs-1.tar
+```
+4. Run the docker container
+
+armv7 image (armhf)
+
 ```
 $ docker run -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static --rm -it armv7/vcs-1:rs-ocv-comp
 ```
 ARMv8 image (arm64)
-```
-$ docker load --input armv8_vcs-1.tar
+
 ```
 $ docker run -v /usr/bin/qemu-aarch64-static:/usr/bin/qemu-aarch64-static --rm -it armv8/vcs-1:rs-ocv-comp
 ```
