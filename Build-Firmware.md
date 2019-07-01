@@ -97,8 +97,6 @@ $ petalinux-config --get-hw-description -p .
 
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary sd
 
-> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> dtb image settings -> image storage media -> primary sd
-
 > Image Packaging Configurations -> Root filesystem type -> SD card
 
 > DTG Settings > Kernel Bootargs > [ ] generate boot args automatically
@@ -536,10 +534,10 @@ to the system file on the uSD
 + `sudo tar -xvzf ./rootfs.tar.gz`
 + Insert the SD card in the board, and when it boots, User="root", Password="root".
 12. If you want to run Ubuntu Zynq on the board: (Assumming the SD card is mounted at /media/)
-+ `cd <path_to_Petalinux_project>/FM191_kernel`
-+ `sudo cp ./images/linux/BOOT.BIN /media/BOOT` 
-+ `sudo cp ./images/linux/image.ub /media/BOOT` 
-+ `sudo cp ./images/linux/system.dtb /media/BOOT` 
+> `cd <path_to_Petalinux_project>/FM191_kernel`
+> `sudo cp ./images/linux/BOOT.BIN /media/BOOT` 
+> `sudo cp ./images/linux/image.ub /media/BOOT` 
+
 + Download Ubuntu 16.04 rootfs for ARM: `wget -c https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz` (This fetches the file in your current directory)
 + `tar xf ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz`
 + Assumming that /media/rootfs is where the SD card is mounted, and it's empty: `sudo tar xfvp ./*-*-*-armhf-*/armhf-rootfs-*.tar -C /media/rootfs/ && sync && sudo chown root:root /media/rootfs/ && sudo chmod 755 /media/rootfs/` 
