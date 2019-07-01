@@ -535,7 +535,9 @@ to the system file on the uSD
 + Insert the SD card in the board, and when it boots, User="root", Password="root".
 12. If you want to run Ubuntu Zynq on the board: (Assumming the SD card is mounted at /media/)
 > `cd <path_to_Petalinux_project>/FM191_kernel`
+
 > `sudo cp ./images/linux/BOOT.BIN /media/BOOT` 
+
 > `sudo cp ./images/linux/image.ub /media/BOOT` 
 
 + Download Ubuntu 16.04 rootfs for ARM: `wget -c https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz` (This fetches the file in your current directory)
