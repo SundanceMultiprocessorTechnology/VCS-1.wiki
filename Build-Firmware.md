@@ -586,6 +586,16 @@ to the system file on the uSD
 
 + in the system file on the uSD, open /etc/modules and add uio_pdrv_genirq.ko
 
+**For Docker:**
++ copy the folder from the Petalinux project ./FM191_kernel/build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ to the system file on the uSD /lib/modules
+
+boot linux then:
+
+```
+>>sudo apt install module-init-tools
+>>sudo depmod -a
+>>sudo usermod -a -G docker ubuntu
+```
 
 # Preparing SD Card
 
