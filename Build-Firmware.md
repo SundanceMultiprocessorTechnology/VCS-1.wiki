@@ -203,6 +203,7 @@ Enable IP tables and NAT for docker:
 / {
 chosen{
  bootargs = "earlycon clk_ignore_unused console=ttyPS0,115200 earlyprintk root=/dev/mmcblk1p2 rw rootwait uio_pdrv_genirq.of_id=generic-uio";
+// If booting from the filesystem on SATA drive change root= in bootargs, ie root=/dev/sda1
  };
 
  memory {    // Reduce memory for framebuffers
