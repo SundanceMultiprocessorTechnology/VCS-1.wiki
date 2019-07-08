@@ -591,7 +591,7 @@ CONFIG_EXT4_USE_FOR_EXT2=y
 
 + Edit the file linux-xlnx_%.bbappend by adding the file you just created (file://0001-spi-mod.patch): 
 ```
-$ nano Projects/FM191_2/plnx_FM191/project-spec/meta-user/recipes-kernel/linux/linux-xlnx_%.bbappend
+$ nano project-spec/meta-user/recipes-kernel/linux/linux-xlnx_%.bbappend
 ```
 
 ```
