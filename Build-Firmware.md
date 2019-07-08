@@ -521,7 +521,11 @@ index cda10719d1d1..4f3779d3aa09 100644
 2.17.1
 
 ```
-+ Create the file "docker.cfg" and copy the following inside:
++ Create the file "docker.cfg" 
+```
+$ nano project-spec/meta-user/recipes-kernel/linux/linux-xlnx/docker.cfg
+```
+and copy the following inside:
 ```
 CONFIG_NAMESPACES=y
 CONFIG_NET_NS=y
