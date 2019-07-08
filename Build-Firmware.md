@@ -107,6 +107,8 @@ $ petalinux-config --get-hw-description -p .
 
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary sd
 
+> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> dtb image settings -> image storage media -> primary sd
+
 > Image Packaging Configurations -> Root filesystem type -> SD card
 
 > DTG Settings > Kernel Bootargs > [ ] generate boot args automatically
