@@ -68,6 +68,9 @@ $ vivado -mode tcl
 ```
 > Vivado% source FM191_ZXXXX.tcl
 
+**NOTE:** You might require to change the installation path in this line of the script:
+_source /home/Xilinx/SDK/2018.3/settings64.sh_
+
 This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.sdk/\*.hdf
