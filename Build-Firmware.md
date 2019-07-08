@@ -59,7 +59,11 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 
 ## Steps:
 1. Download the Firmware repository.
-2. Open Vivado, and go to "Tools -> Run tcl Script..." Browse Browse "FM191_ZXXXX.tcl", in ../Firmware/201X.X/ZUXXX/FM191*
+2.a Open Vivado, and go to "Tools -> Run tcl Script..." Browse Browse "FM191_ZXXXX.tcl", in ../Firmware/201X.X/ZUXXX/FM191*
+
+or run vivado on the tcl mode
+2.b $ vivado -mode tcl
+> Vivado% source FM191_ZXXXX.tcl
 
 This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
 * \<project_path\>/FM191_ZXXXX/FM191_ZXXXX.runs/impl_1/\*.bit
