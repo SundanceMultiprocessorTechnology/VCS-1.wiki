@@ -154,6 +154,7 @@ Following settings are required to enable Input device, multimedia and USB relat
 > Device Drivers -> Userspace I/O drivers -> Userspace I/O platform driver with generic IRQ handling -> set it as \<*\> 
 
 > Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
+> Device Drivers -> Graphics support -> <*> ARM Mali Display Processor
 
 **NOTE** In petalinux 2018.3 these two options can be found in 
 > Device Drivers -> Graphics support -> Frame Buffer Devices ->  Simple Framebuffer
