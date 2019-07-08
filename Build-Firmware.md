@@ -145,13 +145,15 @@ except locale.Error:
 **NOTE 2 (seen in Petalinux 18.3): if at this step, Menuconfig gets stuck at 99%, try to apply this fix:**
 * https://www.xilinx.com/support/answers/71814.html
 
+**General Setup**
+
 Disable initramfs in kernel configuration GUI at 
 
-> General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support’
+> General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support
 
-Following settings are required to enable Input device, multimedia and USB related settings
+**Device Drivers**
 
-> Device Drivers -> Userspace I/O drivers -> Userspace I/O platform driver with generic IRQ handling -> set it as \<*\> 
+> Device Drivers -> Userspace I/O drivers -> \<*\> Userspace I/O platform driver with generic IRQ handling
 
 **2017.4** Graphics support -- start --
 
@@ -161,65 +163,80 @@ Following settings are required to enable Input device, multimedia and USB relat
 
 **2018.3** Graphics support -- start --
 
-> Device Drivers -> Graphics support -> <*> ARM Mali Display Processor
+> Device Drivers -> Graphics support -> \<*\> ARM Mali Display Processor
 
-> Device Drivers -> Graphics support -> <*> Xilinx Zynq OpenCL
+> Device Drivers -> Graphics support -> \<*\> Xilinx Zynq OpenCL
 
-> Device Drivers -> Frame buffer Devices -> Simple framebuffer support
+> Device Drivers -> Graphics support -> Frame buffer Devices -> Simple framebuffer support
 
 **2018.3** Graphics support -- end --
 
-> Device Drivers->Input device support->Event interface
+Input device support
 
-> Device Drivers->Input device support->Keyboards
+> Device Drivers -> Input device support -> Event interface
 
-> Device Drivers->Input device support->Mouse interface
+> Device Drivers -> Input device support -> Keyboards
 
-> Device Drivers->Multimedia support->Media USB Adapters->USB Video Class (UVC)
+> Device Drivers -> Input device support-> \<*\> Mouse interface
 
-> Device Drivers->Multimedia support->Cameras/video grabbers support’
+Multimedia support
 
-> Device Drivers->Multimedia support->V4L platform devices
+> Device Drivers -> Multimedia support -> Media USB Adapters -> USB Video Class (UVC)
 
-> Device Drivers->USB support -> USB Wireless Device Management support
+> Device Drivers -> Multimedia support -> Cameras/video grabbers support’
 
-> Device Drivers->HID support->Generic HID driver
+> Device Drivers -> Multimedia support - >V4L platform devices
 
-> Device Drivers->HID support->USB HID support->USB HID transport layer
+HID support
+
+> Device Drivers -> HID support -> Generic HID driver
+
+> Device Drivers -> HID support -> USB HID support -> USB HID transport layer
+
+Sound card support
+
+> Device Drivers -> Sound card support
+
+> Device Drivers-> Sound card support-> Advanced Linux Sound Architecture enabling ALSA support
+
+Other Device Drivers
+
+> Device Drivers -> USB support -> \<*\> USB Wireless Device Management support
 
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
-Disable the PMBUS PMIC
+> Device Drivers -> Pulse-Width Modulation (PWM) Support
 
-> Device Drivers->Hardware Monitoring support->PMBus support->Maxim MAX20751’
+> Device Drivers -> Virtualization drivers
 
-Enable the PHY settings
+> Device Drivers -> \<*\> FMC support -> \<*\> FMC mezzanine driver to write I2C EEPROM
 
-> Device Drivers->PHY Subsystem->Xilinx ZynqMP PHY driver’
+> Device Drivers -> PHY Subsystem -> Xilinx ZynqMP PHY driver
 
-Enable sound related settings:
+**Disable** the PMBUS PMIC
 
-> Device Drivers->Sound card support’
+> Device Drivers -> Hardware Monitoring support -> PMBus support->Maxim MAX20751
 
-> Device Drivers->Sound card support->Advanced Linux Sound Architecture’ enabling ALSA support
+** Kernel hacking **
 
-> Kernel hacking > Tracers > Kernel Function Tracer
+> Kernel hacking -> Tracers -> Kernel Function Tracer
 
-Enable IP tables and NAT for docker:
+**Networking Support** (docker):
 
-> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> <*> Netfilter connection tracking support
 
-> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> IPv4 connection tracking support
-
-> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> IPv4 NAT
-
-> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> IP tables support
-
-> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> iptables NAT support
-
-> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> MASQUERADE target support
+> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> \<*\> Netfilter connection tracking support
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> {*} ipv4/IPV6 redirect support
+
+> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\>  IPv4 connection tracking support (required for NAT)
+
+> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\> IPv4 NAT
+
+> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\>  IP tables support (required for filtering/masq/NAT)
+
+> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\> iptables NAT support
+
+> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\> MASQUERADE target support
 
 
 + Save the configuration and exit
