@@ -228,8 +228,6 @@ Other Device Drivers
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> \<*\> Netfilter connection tracking support
 
-> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> {*} ipv4/IPV6 redirect support
-
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\>  IPv4 connection tracking support (required for NAT)
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\> IPv4 NAT
@@ -240,6 +238,7 @@ Other Device Drivers
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\> MASQUERADE target support
 
+> Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> {*} ipv4/IPV6 redirect support
 
 + Save the configuration and exit
 + Edit system-user.dtsi
