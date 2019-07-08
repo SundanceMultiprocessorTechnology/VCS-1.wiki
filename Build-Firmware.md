@@ -152,22 +152,34 @@ Disable initramfs in kernel configuration GUI at
 Following settings are required to enable Input device, multimedia and USB related settings
 
 > Device Drivers -> Userspace I/O drivers -> Userspace I/O platform driver with generic IRQ handling -> set it as \<*\> 
+
 > Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
 
 **NOTE** In petalinux 2018.3 these two options can be found in 
 > Device Drivers -> Graphics support -> Frame Buffer Devices ->  Simple Framebuffer
 
 > Device Drivers -> Graphics support -> Xilinx Zynq OpenCL
+
 > Device Drivers -> Graphics support -> ARM Mali Display Processor
+
 > Device Drivers->Input device support->Event interface
+
 > Device Drivers->Input device support->Keyboards
+
 > Device Drivers->Input device support->Mouse interface
+
 > Device Drivers->Multimedia support->Media USB Adapters->USB Video Class (UVC)
+
 > Device Drivers->Multimedia support->Cameras/video grabbers support’
+
 > Device Drivers->Multimedia support->V4L platform devices
+
 > Device Drivers->USB support -> USB Wireless Device Management support
+
 > Device Drivers->HID support->Generic HID driver
+
 > Device Drivers->HID support->USB HID support->USB HID transport layer
+
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
 Disable the PMBUS PMIC
@@ -181,17 +193,25 @@ Enable the PHY settings
 Enable sound related settings:
 
 > Device Drivers->Sound card support’
+
 > Device Drivers->Sound card support->Advanced Linux Sound Architecture’ enabling ALSA support
+
 > Kernel hacking > Tracers > Kernel Function Tracer
 
 Enable IP tables and NAT for docker:
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> <*> Netfilter connection tracking support
+
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> IPv4 connection tracking support
+
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> IPv4 NAT
+
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> IP tables support
+
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> iptables NAT support
+
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> <*> MASQUERADE target support
+
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> {*} ipv4/IPV6 redirect support
 
 
