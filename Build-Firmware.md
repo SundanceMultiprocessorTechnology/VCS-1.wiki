@@ -217,7 +217,7 @@ Other Device Drivers
 
 > Device Drivers -> Hardware Monitoring support -> PMBus support->Maxim MAX20751
 
-** Kernel hacking **
+**Kernel hacking**
 
 > Kernel hacking -> Tracers -> Kernel Function Tracer
 
@@ -240,7 +240,11 @@ Other Device Drivers
 
 
 + Save the configuration and exit
-+ Go to .../FM191_kernel/project-spec/meta-user/recipes-bsp/device-tree/files/ and modify the file "system-user.dtsi", copying this content and save:
++ Edit system-user.dtsi
+```
+$ nano project-spec/meta-user/recipes-bsp/device-tree/files/system-user.dtsi
+```
+ copying this content and save:
 
 
 **Note**: If using 1GB instead of 2GB of DDR, uncomment the lines for 1GB assembly variant and comment the lines for 2GB assembly variant
@@ -393,10 +397,13 @@ chosen{
 
 
 ```
-+ Go to ./FM191_kernel/project-spec/meta-user/recipes-kernel/linux/linux-xlnx
-+ Create the file "0001-spi-mod.patch" and copy the following inside:
++ Create the file "0001-spi-mod.patch"
+```
+$ nano project-spec/meta-user/recipes-kernel/linux/linux-xlnx/0001-spi-mod.patch
+```
+copy the following and paste in the file:
 
-2017.4:
+**2017.4**:
 ```
 From 01dffe11abd79b6813e157c47c7d9c0bb0d9fc17 Mon Sep 17 00:00:00 2001
 From: OpenEmbedded <oe.patch@oe>
@@ -462,7 +469,7 @@ index 2e05046f866b..d780491b8013 100644
 
 ```
 
-2018.3:
+**2018.3**:
 
 ```
 From 8f56faf9275bb6926ed7294d47e789a4bf10cf31 Mon Sep 17 00:00:00 2001
@@ -582,8 +589,10 @@ CONFIG_EXT4_USE_FOR_EXT2=y
 
 ```
 
-+ Go to ./FM191_kernel/Projects/FM191_2/plnx_FM191/project-spec/meta-user/recipes-kernel/linux
-+ Edit the file linux-xlnx_%.bbappend by adding the file you just created (file://0001-spi-mod.patch):
++ Edit the file linux-xlnx_%.bbappend by adding the file you just created (file://0001-spi-mod.patch): 
+```
+$ nano Projects/FM191_2/plnx_FM191/project-spec/meta-user/recipes-kernel/linux/linux-xlnx_%.bbappend
+```
 
 ```
 SRC_URI += "file://user_2018-08-29-12-34-00.cfg \
@@ -593,8 +602,12 @@ SRC_URI += "file://user_2018-08-29-12-34-00.cfg \
 
 FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 ```
-+ Go to ./FM191_kernel/project-spec/meta-user/conf/machine
-+ Create the file "docker-systemd-zcu102-zynqmp.conf" and copy the following inside:
++ Create the file "docker-systemd-zcu102-zynqmp.conf"
+```
+$ nano project-spec/meta-user/conf/machine/docker-systemd-zcu102-zynqmp.conf
+```
+and copy the following inside:
+
 ```
 # Inherit all the properties from the zcu102-zynqmp machine
 require conf/machine/zcu102-zynqmp.conf
@@ -614,7 +627,10 @@ IMAGE_INSTALL_append = " connman"
 
 ```
 
-+ `petalinux-build`
++ Build 
+```
+$ petalinux-build
+```
 +  create the First Stage Bootloader in Xilinx SDK using the source code from here:
 https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/FSBL
 +  copy the fsbl.elf you just built in your petalinux project folder under ./images/linux
