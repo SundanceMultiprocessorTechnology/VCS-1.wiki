@@ -99,13 +99,11 @@ This generates a Hardware Platform project, FSBL project, App project, and a BOO
 1. Create a folder wherever you want.
 2. Copy the generated .hdf file in it.
 3. Assumming Petalinux is installed, and the current directory is the created previously: 
-+ `petalinux-create --type project --template zynqMP --name FM191_kernel` 
-+ `cd FM191_kernel && mv ../*.hdf .`
 ```
+$ petalinux-create --type project --template zynqMP --name FM191_kernel` 
+$ cd FM191_kernel && mv ../*.hdf .
 $ petalinux-config --get-hw-description -p .
 ```
-
-> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary sd
 
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> from boot image
 
@@ -113,7 +111,7 @@ $ petalinux-config --get-hw-description -p .
 
 > DTG Settings > Kernel Bootargs > [ ] generate boot args automatically
 
-Set following kernel bootargs
+Set the following kernel bootargs
 
 > earlycon clk_ignore_unused earlyprintk root=/dev/mmcblk0p2 rw rootwait cma=1024M
 
