@@ -698,22 +698,38 @@ $ sudo gparted
 3. Select the SD card in gparted. Please, make sure it's the SD card, otherwise you can do irreversible damage and lose your files.
 4. Make sure it's unmounted (you can right click on any partition of the SD card and select "unmount"), and delete the partition of the SD card so that it displays "unallocated".
 5. Right click the unallocated space and create a new partition (clicking on "new"):
-+ Free Space Proceeding (MiB): 4
-+ New Size (MiB) : 512
-+ Free space following (MiB): it will automatically select the rest
-+ Align to: MiB
-+ Create as: Primary Partition
-+ Filesystem : fat32
-+ Label : BOOT
+
+> Free Space Proceeding (MiB): 4
+
+> New Size (MiB) : 512
+
+> Free space following (MiB): it will automatically select the rest
+
+> Align to: MiB
+
+> Create as: Primary Partition
+
+> Filesystem : fat32
+
+> Label : BOOT
+
 6. Click on "Add"
 7. Right click the remaining unallocated space and click on "new":
-+ Free Space Proceeding (MiB): 0
-+ New size (MiB) : it automatically shows the full size
-+ Free Space Following(MiB): 0
-+ Align to: MiB
-+ Create as: Primary Partition
-+ Filesystem : ext4
-+ Label : rootfs
+
+> Free Space Proceeding (MiB): 0
+
+> New size (MiB) : it automatically shows the full size
+
+> Free Space Following(MiB): 0
+
+> Align to: MiB
+
+> Create as: Primary Partition
+
+> Filesystem : ext4
+
+> Label : rootfs
+
 8. Click on "Add"
 9. Apply all operations to create the partitions (Edit -> Apply All Operations). Click on "Apply" when asked if you are sure. Click on "Close" when it finishes.
 10. Close gparted
