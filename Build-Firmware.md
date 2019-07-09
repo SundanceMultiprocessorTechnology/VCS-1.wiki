@@ -721,15 +721,17 @@ $ sudo gparted
 ## Final steps previous to test on the board: 
 
 11. If you want to run Linux on the board: (Assumming the SD card is mounted at /media/)
-+ `cd <path_to_Petalinux_project>/FM191_kernel`
-+ `sudo cp ./images/linux/BOOT.BIN /media/BOOT`  
-+ `sudo cp ./images/linux/image.ub /media/BOOT`  
-+ `sudo cp ./images/linux/system.dtb /media/BOOT`  
-+ `sudo cp ./images/linux/rootfs.tar.gz /media/rootfs`  
-+ `sudo chown root:root /media/rootfs`
-+ `sudo chmod 755 /media/rootfs`
-+ `cd /media/rootfs`
-+ `sudo tar -xvzf ./rootfs.tar.gz`
+```
+$ cd <path_to_Petalinux_project>/FM191_kernel
+$ sudo cp ./images/linux/BOOT.BIN /media/BOOT  
+$ sudo cp ./images/linux/image.ub /media/BOOT  
+$ sudo cp ./images/linux/system.dtb /media/BOOT  
+$ sudo cp ./images/linux/rootfs.tar.gz /media/rootfs  
+$ sudo chown root:root /media/rootfs
+$ sudo chmod 755 /media/rootfs
+$ cd /media/rootfs
+$ sudo tar -xvzf ./rootfs.tar.gz
+```
 + Insert the SD card in the board, and when it boots, User="root", Password="root".
 12. If you want to run Ubuntu Zynq on the board: (Assumming the SD card is mounted at /media/)
 ```
