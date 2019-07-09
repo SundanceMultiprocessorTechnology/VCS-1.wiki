@@ -740,9 +740,18 @@ $ sudo cp ./images/linux/BOOT.BIN /media/BOOT
 $ sudo cp ./images/linux/image.ub /media/BOOT
 ```
 
-+ Download Ubuntu 16.04 rootfs for ARM: `wget -c https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz` (This fetches the file in your current directory)
-+ `tar xf ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz`
-+ Assumming that /media/rootfs is where the SD card is mounted, and it's empty: `sudo tar xfvp ./*-*-*-armhf-*/armhf-rootfs-*.tar -C /media/rootfs/ && sync && sudo chown root:root /media/rootfs/ && sudo chmod 755 /media/rootfs/` 
++ Download Ubuntu 16.04 rootfs for ARM: 
+```
+$ wget -c https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz
+$ tar xf ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz
+```
++ Assumming that /media/rootfs is where the SD card is mounted, and it's empty: 
+```
+$ sudo tar xfvp ./*-*-*-armhf-*/armhf-rootfs-*.tar -C /media/rootfs/ 
+$ sync 
+$ sudo chown root:root /media/rootfs/ 
+$ sudo chmod 755 /media/rootfs/
+``` 
 + Insert the SD card in the board, and when it boots, User="ubuntu", Password="temppwd".
 
 
