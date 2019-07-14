@@ -105,7 +105,9 @@ $ cd FM191_kernel && mv ../*.hdf .
 $ petalinux-config --get-hw-description -p .
 ```
 
-> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> from boot image
+> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary SD
+
+> Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> dtb image settings -> image storage media -> from boot image
 
 > Image Packaging Configurations -> Root filesystem type -> SD card
 
