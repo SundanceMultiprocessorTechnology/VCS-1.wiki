@@ -209,10 +209,6 @@ Other Device Drivers
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
-> Device Drivers -> Virtualization drivers
-
-> Device Drivers -> \<*\> FMC support -> \<*\> FMC mezzanine driver to write I2C EEPROM
-
 > Device Drivers -> PHY Subsystem -> Xilinx ZynqMP PHY driver
 
 **Disable** the PMBUS PMIC
@@ -605,8 +601,7 @@ $ nano project-spec/meta-user/recipes-kernel/linux/linux-xlnx_%.bbappend
 ```
 SRC_URI += "file://user_<date>.cfg \
             file://0001-spi-mod.patch \
-            file://docker.cfg \
-            "
+            file://docker.cfg"
 
 FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 ```
@@ -615,6 +610,7 @@ FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 _Create the file "docker-systemd-zcu102-zynqmp.conf"_
 
 ```
+$ mkdir -p project-spec/meta-user/conf/machine
 $ nano project-spec/meta-user/conf/machine/docker-systemd-zcu102-zynqmp.conf
 ```
 and copy the following inside:
