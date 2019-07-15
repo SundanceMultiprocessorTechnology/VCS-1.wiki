@@ -650,7 +650,7 @@ $ petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./
 
 **2018.3**
 ```
-petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/system.bit --u-boot --pmufw ./images/linux/pmufw.elf
+$ petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/system.bit --u-boot --pmufw ./images/linux/pmufw.elf
 ```
 
 
@@ -669,7 +669,7 @@ in the system file on the uSD, open /etc/modules and add uio_pdrv_genirq.ko
 **For Docker:**
 + copy the folder from the Petalinux project 
 ```
-$ cp build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ <target>/lib/modules
+$ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ <target>/lib/modules
 ```
 where the \<target\> is the system file onthe uSD
 
