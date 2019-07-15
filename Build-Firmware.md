@@ -673,9 +673,9 @@ in the system file on the uSD, open /etc/modules and add uio_pdrv_genirq.ko
 **For Docker:**
 + copy the folder from the Petalinux project 
 ```
-$ cp build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ <target>/lib/modules/lib/modules
+$ cp build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ <target>/lib/modules
 ```
-where the <target> is the system file onthe uSD
+where the \<target\> is the system file onthe uSD
 
 boot linux then:
 
