@@ -143,7 +143,7 @@ except locale.Error:
 
 **General Setup**
 
-Disable initramfs in kernel configuration GUI at 
+_**Disable**_ initramfs in kernel configuration GUI at 
 
 > General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support
 
