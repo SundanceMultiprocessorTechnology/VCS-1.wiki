@@ -209,10 +209,6 @@ Other Device Drivers
 
 > Device Drivers -> Hardware Monitoring support -> PMBus support->Maxim MAX20751
 
-**Kernel hacking**
-
-> Kernel hacking -> Tracers -> Kernel Function Tracer
-
 **Networking Support** (docker):
 
 
