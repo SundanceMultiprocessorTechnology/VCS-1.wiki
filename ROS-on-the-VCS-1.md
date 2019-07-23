@@ -21,7 +21,7 @@ If you experience issues connecting to the keyserver, you can try substituting h
 
 Installation
 
-First, make sure your Ubutntu package index is up-to-date:
+First, make sure your Ubuntu package index is up-to-date:
 ```
 sudo apt update
 ```
