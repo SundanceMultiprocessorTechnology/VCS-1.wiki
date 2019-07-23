@@ -2,9 +2,9 @@
 This tutorial will guide users to install [ROS Lunar](http://wiki.ros.org/lunar/Installation/Ubuntu) on the EMC2-Zxxxx.
 
 ## Prerequisites
-* PC running Ubuntu 16.04.03 64bits LTS (or later).
+* PC running Ubuntu 18.04 [i386,x86_64] LTS (or later).
 * Sundance's EMC2 populated with a Zynq 7 Series or Zynq UltraScale+ Series.
-* Ubuntu 16.04.03 Armhf running on the EMC2-Zxxxx (instructions available)
+* Ubuntu 18.04 [Arm32,Arm64] running on the EMC2-Zxxxx (instructions available)
 
 ## Installation
 
