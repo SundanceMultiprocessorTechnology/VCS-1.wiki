@@ -383,6 +383,19 @@ chosen{
  status = "disabled";
 };
 
+&amba{
+        dpu{
+                compatible="xilinx,dpu";
+                base-addr=<0xBF000000>;
+                dpucore{
+                        compatible="xilinx,dpucore";
+                        interrupt-parent=<&gic>;
+                        interrupts=<0x0 139 0x1>;
+                        core-num=<0x1>;
+                };
+        };
+};
+
 
 ```
 _Create the file "0001-spi-mod.patch"_
