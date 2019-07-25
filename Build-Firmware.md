@@ -390,7 +390,7 @@ chosen{
                 dpucore{
                         compatible="xilinx,dpucore";
                         interrupt-parent=<&gic>;
-                        interrupts=<0x0 139 0x1>;
+                        interrupts=<0x0 x8B 0x1>;
                         core-num=<0x1>;
                 };
         };
