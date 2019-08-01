@@ -651,7 +651,7 @@ It is modified to configure the clock synthesizer, ethernet, USB, VTC, TPG and V
 +  Add the following files (adv7511.c, adv7511.h, register_map_mod.h, si5338.c, si5338.h, tpg.c, tpg.h, vdma.c, vdma.h, vtc.c, vtc.h) 
 from https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/FSBL to your fsbl folder
 
-+  Modified the files (xfsbl_board.c, xfsbl_board.h, xfsbl_main.c) 
++  Modified the files (xfsbl_board.c, xfsbl_board.h, xfsbl_main.c, xfsbl_hooks.c) 
 searched for "SUN_MOD" in the source code from 
 https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/FSBL
 
