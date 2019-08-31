@@ -59,9 +59,7 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 
 > Xilinx/Vivado/2019.1/data/boards/board_files/
 
-> Xilinx/SDK/2019.1/data/boards/board_files/
-
-> Petalinux/tools/xsct/SDK/2019.1/data/boards/board_files/
+> Xilinx/Scout/2019.1/data/boards/board_files/
 
 # Building the firmware and generating standalone tests
 
