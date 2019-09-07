@@ -61,6 +61,8 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 
 > Xilinx/Scout/2019.1/data/boards/board_files/
 
+> Xilinx/petalinux/2019.1/tools/xsct/data/boards/board_files/
+
 # Building the firmware and generating standalone tests
 
 ## Steps:
