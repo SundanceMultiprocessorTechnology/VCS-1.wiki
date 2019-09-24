@@ -395,6 +395,7 @@ chosen{
  status = "disabled";
 };
 
+///////////////////////////// DPU CORE ////////////////////
 &amba{
         dpu{
                 compatible="xilinx,dpu";
