@@ -205,7 +205,11 @@ Sound card support
 
 Other Device Drivers
 
+> Device Drivers -> USB support -> \<*\> UHCI HCD (,ost Intel and VIA) support
+
 > Device Drivers -> USB support -> \<*\> USB Wireless Device Management support
+
+> Device Drivers -> USB support -> USB Serial Converter Support
 
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
