@@ -106,12 +106,14 @@ This generates a Hardware Platform project, FSBL project, App project, and a BOO
 
 1. Create a folder wherever you want.
 2. Copy the generated .hdf file in it.
-3. Assumming Petalinux is installed, and the current directory is the created previously: 
+3. Assuming Petalinux is installed, and the current directory is created previously: 
 ```
 $ petalinux-create --type project --template zynqMP --name FM191_kernel
 $ cd FM191_kernel && mv ../*.hdf .
-$ petalinux-config --get-hw-description -p .
+$ petalinux-config --get-hw-description -p . 
 ```
+
+Troubleshooting [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-trouble-shouting)
 
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary SD
 
@@ -123,31 +125,6 @@ Save the configuration and exit
 ```
 $ petalinux-config -c kernel
 ```
-
-**NOTE 1 (reported in Petalinux 17.4): if at this step, this error happens:**
-
-    INFO] bitbake virtual/kernel -c menuconfig
-    ERROR:  OE-core's config sanity checker detected a potential misconfiguration.
-    Either fix the cause of this error or at your own risk disable the checker (see sanity.conf).
-    Following is the list of potential problems / advisories:
-    You system needs to support the en_US.UTF-8 locale.
-
-Solve it changing "petalinux_installation_path/components/yocto/source/arm/layers/core/meta/classes/sanity.bbclass" code, adding the "return" line below:
-```
-def sanity_check_locale(d):
-"""
-Currently bitbake switches locale to en_US.UTF-8 so check that this locale actually exists.
-"""
-return # disabled by user due to problems with Ubuntu/testing
-import locale
-try:
-    locale.setlocale(locale.LC_ALL, "en_US.UTF-8")
-except locale.Error:
-    raise_sanity_error("You system needs to support the en_US.UTF-8 locale.", d)
-```
-
-**NOTE 2 (seen in Petalinux 18.3): if at this step, Menuconfig gets stuck at 99%, try to apply this fix:**
-* https://www.xilinx.com/support/answers/71814.html
 
 **General Setup**
 
