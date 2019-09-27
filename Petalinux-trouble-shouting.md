@@ -4,9 +4,13 @@ Errors and solutions:
 * 'petalinux-config -c kernel' error:
 
 >    INFO] bitbake virtual/kernel -c menuconfig
+
 >    ERROR:  OE-core's config sanity checker detected a potential misconfiguration.
+
 >    Either fix the cause of this error or at your own risk disable the checker (see sanity.conf).
+
 >    Following is the list of potential problems / advisories:
+
 >    The system needs to support the en_US.UTF-8 locale.
 
 Solve it changing "petalinux_installation_path/components/yocto/source/arm/layers/core/meta/classes/sanity.bbclass" code, adding the "return" line below:
