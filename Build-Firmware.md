@@ -114,7 +114,7 @@ $ petalinux-create --type project --template zynqMP --name FM191_kernel
 $ cd FM191_kernel && mv ../*.hdf .
 $ petalinux-config --get-hw-description -p . 
 ```
-**Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-trouble-shouting)**
+**Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-troubleshooting)**
 
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary SD
 
@@ -127,7 +127,7 @@ Save the configuration and exit
 $ petalinux-config -c kernel
 ```
 
-**Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-trouble-shouting)**
+**Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-troubleshooting)**
 
 **General Setup**
 
