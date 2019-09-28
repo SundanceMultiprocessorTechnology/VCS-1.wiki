@@ -1,5 +1,5 @@
 Errors and solutions:
-* Errors petalinux-config 2018.3 - sourcing yocto recipies as arm instead of aarch63 [solution](https://forums.xilinx.com/t5/Configuration/Errors-petalinux-config-2018-3-sourcing-yocto-recipies-as-arm/m-p/1025287#M14080)
+* Errors petalinux-config 2018.3 - sourcing yocto recipies as arm instead of aarch64 [solution](https://forums.xilinx.com/t5/Configuration/Errors-petalinux-config-2018-3-sourcing-yocto-recipies-as-arm/m-p/1025287#M14080)
 * Error: The OE SDK/ADT was detected as already being present in this shell environment. Please use a clean shell when sourcing this environment script. ERROR: Failed to source bitbake - [solution](https://forums.xilinx.com/t5/Embedded-Linux/Error-The-OE-SDK-ADT-was-detected-as-already-being-present-in/m-p/1018763)
 * 'petalinux-config -c kernel' error:
 
