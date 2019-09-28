@@ -195,7 +195,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> USB support -> USB Serial Converter Support
 
-**2019.1** Graphics support -- start --
+**2019.1** USB-c support -- start --
 
 > Device Drivers -> USB support -> USB Type-C Support -> \<*\> USB Type-C Port Controller Manager
 
@@ -203,7 +203,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> USB support -> USB Type-C Support -> \<*\> USB Type-C Connector System Software Interface driver
 
-**2019.1** Graphics support -- end --
+**2019.1** USB-c support -- end --
 
 **Other Devices**
 
