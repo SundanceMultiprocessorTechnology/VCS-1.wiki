@@ -30,4 +30,5 @@ except locale.Error:
 ```
 % nano project-spec/meta-user/conf/petalinuxbsp.conf
 ```
-> set `OE_TERMINAL = "bash"`
+set
+> `OE_TERMINAL = "bash"`
