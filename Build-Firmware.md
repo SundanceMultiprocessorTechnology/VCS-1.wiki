@@ -209,7 +209,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
-**2019.1** USB-c support -- start --
+**2019.1** SPI support -- start --
 
 > Device Drivers -> SPI support -> \[*\]SPI slave protocol handlers
 
@@ -217,7 +217,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> SPI support -> \<*\> 
 
-**2019.1** USB-c support -- end --
+**2019.1** SPI support -- end --
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
