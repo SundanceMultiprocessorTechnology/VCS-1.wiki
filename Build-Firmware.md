@@ -745,10 +745,10 @@ $ sudo gparted
 $ cd <path_to_Petalinux_project>/FM191_kernel
 $ mkdir -p tmp/rootfs
 $ mkdir -p tmp/BOOT
-$ sudo cp images/linux/BOOT.BIN tmp/BOOT  
-$ sudo cp images/linux/image.ub tmp/BOOT  
-$ sudo cp images/linux/system.dtb tmp/BOOT  
-$ sudo cp images/linux/rootfs.tar.gz tmp/rootfs
+$ cp images/linux/BOOT.BIN tmp/BOOT  
+$ cp images/linux/image.ub tmp/BOOT  
+$ cp images/linux/system.dtb tmp/BOOT  
+$ cp images/linux/rootfs.tar.gz tmp/rootfs
 $ cd tmp
 $ zip boot_files.zip -r * 
 ```
@@ -756,8 +756,9 @@ $ zip boot_files.zip -r *
 11.b. If you want to run Ubuntu Zynq on the board:
 ```
 $ cd <path_to_Petalinux_project>/FM191_kernel
-$ sudo cp images/linux/BOOT.BIN tmp/BOOT
-$ sudo cp images/linux/image.ub tmp/BOOT
+$ mkdir -p tmp/BOOT
+$ cp images/linux/BOOT.BIN tmp/BOOT
+$ cp images/linux/image.ub tmp/BOOT
 $ cd tmp
 $ zip boot_files.zip -r * 
 ```
