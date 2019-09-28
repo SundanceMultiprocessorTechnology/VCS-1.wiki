@@ -26,4 +26,8 @@ try:
 except locale.Error:
     raise_sanity_error("You system needs to support the en_US.UTF-8 locale.", d)
 ```
-* 'petalinux-config -c kernel' Menuconfig gets stuck at 99% - [solution](https://www.xilinx.com/support/answers/71814.html)
+* 'petalinux-config -c kernel' Menuconfig gets stuck at 99% - solution below:
+```
+% nano project-spec/meta-user/conf/petalinuxbsp.conf
+```
+> set OE_TERMINAL = "bash"
