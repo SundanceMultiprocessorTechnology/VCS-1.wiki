@@ -182,7 +182,8 @@ _**Disable**_ initramfs and PMBus support
 > Device Drivers -> Sound card support
 
 > Device Drivers-> Sound card support-> Advanced Linux Sound Architecture enabling ALSA support
-USB Support
+
+**USB Support**
 
 > Device Drivers -> USB support -> \<*\> UHCI HCD (Most Intel and VIA) support
 
