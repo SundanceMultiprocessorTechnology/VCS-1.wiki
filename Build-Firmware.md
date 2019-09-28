@@ -183,7 +183,7 @@ Sound card support
 
 Other Device Drivers
 
-> Device Drivers -> USB support -> \<*\> UHCI HCD (,ost Intel and VIA) support
+> Device Drivers -> USB support -> \<*\> UHCI HCD (Most Intel and VIA) support
 
 > Device Drivers -> USB support -> \<*\> USB Wireless Device Management support
 
