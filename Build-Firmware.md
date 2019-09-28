@@ -187,6 +187,8 @@ Other Device Drivers
 
 > Device Drivers -> USB support -> \<*\> USB Wireless Device Management support
 
+> Device Drivers -> USB support -> \<*\> USB/IP support
+
 > Device Drivers -> USB support -> USB Serial Converter Support
 
 > Device Drivers -> SPI support -> User mode SPI device driver support
