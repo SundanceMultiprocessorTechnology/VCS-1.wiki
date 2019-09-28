@@ -762,17 +762,18 @@ $ cp images/linux/image.ub tmp/BOOT
 $ cd tmp
 $ zip boot_files.zip -r * 
 ```
-12. Unzip and fix the permissions (Assumming the SD card is mounted at /media/)
+12. Unzip and fix the permissions (Assumming the SD card is mounted at /media/sdcard)
+
 ```
-$ unzip boot_files /media
-$ sudo chown root:root /media/rootfs
-$ sudo chmod 755 /media/rootfs
-$ cd /media/rootfs
+$ unzip boot_files /media/sdcard
+$ sudo chown root:root /media/sdcard/rootfs
+$ sudo chmod 755 /media/sdcard/rootfs
+$ cd /media/sdcard/rootfs
 ```
-_Extra step for baremetal linux_
+For baremetal linux:
 ```
 $ sudo tar -xvzf rootfs.tar.gz
 ```
-
+Check [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Install-Ubuntu-minimal-on-the-VCS-1) on how to install ubuntu on the VCS-1.
 
 [Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
