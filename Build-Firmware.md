@@ -159,7 +159,7 @@ Input device support
 
 > Device Drivers -> Input device support -> Keyboards
 
-> Device Drivers -> Input device support-> \<*\> Mouse interface
+> Device Drivers -> Input device support-> \<*\> Mice
 
 Multimedia support
 
