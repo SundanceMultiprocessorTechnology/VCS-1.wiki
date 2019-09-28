@@ -647,16 +647,16 @@ from https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Softw
 searched for "SUN_MOD" in the source code from 
 https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/FSBL
 
-+  copy the fsbl.elf you just built in your petalinux project folder under ./images/linux
++  copy the fsbl.elf you just built in your petalinux project folder under images/linux
 
 **2017.4**
 ```
-$ petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/design_1_wrapper.bit --u-boot --pmufw ./images/linux/pmufw.elf
+$ petalinux-package --boot --format BIN --fsbl images/linux/fsbl.elf --fpga images/linux/design_1_wrapper.bit --u-boot --pmufw images/linux/pmufw.elf
 ```
 
 **2018.3**
 ```
-$ petalinux-package --boot --format BIN --fsbl ./images/linux/fsbl.elf --fpga ./images/linux/system.bit --u-boot --pmufw ./images/linux/pmufw.elf
+$ petalinux-package --boot --format BIN --fsbl images/linux/fsbl.elf --fpga images/linux/system.bit --u-boot --pmufw images/linux/pmufw.elf
 ```
 
 
@@ -675,7 +675,8 @@ in the system file on the uSD, open /etc/modules and add uio_pdrv_genirq.ko
 **For Docker:**
 + copy the folder from the Petalinux project 
 ```
-$ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ <target>/lib/modules
+$ mkdir -p /tmp/rootfs
+$ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ tmp/rootfs/lib/modules
 ```
 where the \<target\> is the system file onthe uSD
 
@@ -738,39 +739,38 @@ $ sudo gparted
 
 ## Final steps previous to test on the board: 
 
-11. If you want to run Linux on the board: (Assumming the SD card is mounted at /media/)
+11.a. If you want to run baremetal Linux on the board:
 ```
 $ cd <path_to_Petalinux_project>/FM191_kernel
-$ sudo cp ./images/linux/BOOT.BIN /media/BOOT  
-$ sudo cp ./images/linux/image.ub /media/BOOT  
-$ sudo cp ./images/linux/system.dtb /media/BOOT  
-$ sudo cp ./images/linux/rootfs.tar.gz /media/rootfs  
+$ mkdir -p tmp/rootfs
+$ mkdir -p tmp/BOOT
+$ sudo cp images/linux/BOOT.BIN tmp/BOOT  
+$ sudo cp images/linux/image.ub tmp/BOOT  
+$ sudo cp images/linux/system.dtb tmp/BOOT  
+$ sudo cp images/linux/rootfs.tar.gz tmp/rootfs
+$ cd tmp
+$ zip boot_files.zip -r * 
+```
++ Insert the SD card in the board, and when it boots, User="root", Password="root".
+11.b. If you want to run Ubuntu Zynq on the board:
+```
+$ cd <path_to_Petalinux_project>/FM191_kernel
+$ sudo cp images/linux/BOOT.BIN tmp/BOOT
+$ sudo cp images/linux/image.ub tmp/BOOT
+$ cd tmp
+$ zip boot_files.zip -r * 
+```
+12. Unzip and fix the permissions (Assumming the SD card is mounted at /media/)
+```
+$ unzip boot_files /media
 $ sudo chown root:root /media/rootfs
 $ sudo chmod 755 /media/rootfs
 $ cd /media/rootfs
-$ sudo tar -xvzf ./rootfs.tar.gz
 ```
-+ Insert the SD card in the board, and when it boots, User="root", Password="root".
-12. If you want to run Ubuntu Zynq on the board: (Assumming the SD card is mounted at /media/)
+_Extra step for baremetal linux_
 ```
-$ cd <path_to_Petalinux_project>/FM191_kernel
-$ sudo cp ./images/linux/BOOT.BIN /media/BOOT
-$ sudo cp ./images/linux/image.ub /media/BOOT
+$ sudo tar -xvzf rootfs.tar.gz
 ```
-
-+ Download Ubuntu 16.04 rootfs for ARM: 
-```
-$ wget -c https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz
-$ tar xf ubuntu-16.04.2-minimal-armhf-2017-06-18.tar.xz
-```
-+ Assumming that /media/rootfs is where the SD card is mounted, and it's empty: 
-```
-$ sudo tar xfvp ./*-*-*-armhf-*/armhf-rootfs-*.tar -C /media/rootfs/ 
-$ sync 
-$ sudo chown root:root /media/rootfs/ 
-$ sudo chmod 755 /media/rootfs/
-``` 
-+ Insert the SD card in the board, and when it boots, User="ubuntu", Password="temppwd".
 
 
 [Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
