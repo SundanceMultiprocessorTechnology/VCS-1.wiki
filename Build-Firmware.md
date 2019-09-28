@@ -209,6 +209,16 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
+**2019.1** USB-c support -- start --
+
+> Device Drivers -> SPI support -> \[*\]SPI slave protocol handlers
+
+> Device Drivers -> SPI support -> \<*\> SPI slave handler reporting boot up time
+
+> Device Drivers -> SPI support -> \<*\> 
+
+**2019.1** USB-c support -- end --
+
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
 > Device Drivers -> PHY Subsystem -> Xilinx ZynqMP PHY driver
