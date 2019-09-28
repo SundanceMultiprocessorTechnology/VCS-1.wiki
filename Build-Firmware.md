@@ -129,9 +129,11 @@ $ petalinux-config -c kernel
 
 **General Setup**
 
-_**Disable**_ initramfs in kernel configuration GUI at 
+_**Disable**_ initramfs and PMBus support 
 
 > General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support
+
+> Device Drivers -> Hardware Monitoring support -> PMBus support->Maxim MAX20751
 
 **Device Drivers**
 
@@ -153,7 +155,7 @@ _**Disable**_ initramfs in kernel configuration GUI at
 
 **2018.3** Graphics support -- end --
 
-Input device support
+**Input device support**
 
 > Device Drivers -> Input device support -> Event interface
 
@@ -161,7 +163,7 @@ Input device support
 
 > Device Drivers -> Input device support-> \<*\> Mice
 
-Multimedia support
+**Multimedia support**
 
 > Device Drivers -> Multimedia support -> Media USB Adapters -> USB Video Class (UVC)
 
@@ -169,19 +171,18 @@ Multimedia support
 
 > Device Drivers -> Multimedia support - >V4L platform devices
 
-HID support
+**HID support**
 
 > Device Drivers -> HID support -> Generic HID driver
 
 > Device Drivers -> HID support -> USB HID support -> USB HID transport layer
 
-Sound card support
+**Sound card support**
 
 > Device Drivers -> Sound card support
 
 > Device Drivers-> Sound card support-> Advanced Linux Sound Architecture enabling ALSA support
-
-Other Device Drivers
+USB Support
 
 > Device Drivers -> USB support -> \<*\> UHCI HCD (Most Intel and VIA) support
 
@@ -191,18 +192,15 @@ Other Device Drivers
 
 > Device Drivers -> USB support -> USB Serial Converter Support
 
+**Other Devices**
+
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
 > Device Drivers -> PHY Subsystem -> Xilinx ZynqMP PHY driver
 
-**Disable** the PMBUS PMIC
-
-> Device Drivers -> Hardware Monitoring support -> PMBus support->Maxim MAX20751
-
 **Networking Support** (docker):
-
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> \<*\> Netfilter connection tracking support
 
