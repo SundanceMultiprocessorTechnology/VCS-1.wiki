@@ -76,3 +76,5 @@ $ sudo umount dev/pts
 $ sudo umount dev
 ```
 11. remove the card safely and reboot. If everything went as expected the VCS-1 should be booting with the new minimal installation.
+
+[Return Home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
