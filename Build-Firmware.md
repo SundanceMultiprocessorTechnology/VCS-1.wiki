@@ -139,15 +139,13 @@ _**Disable**_ initramfs and PMBus support
 
 **Device Drivers**
 
-> Device Drivers -> Userspace I/O drivers -> \<*\> Userspace I/O platform driver with generic IRQ handling
-
 **2017.4** Graphics support -- start --
 
 > Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
 
 **2017.4** Graphics support -- end --
 
-**2018.3** Graphics support -- start --
+**2018.3 and 2019.1** Graphics support -- start --
 
 > Device Drivers -> Graphics support -> \<*\> ARM Mali Display Processor
 
@@ -155,7 +153,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> Graphics support -> Frame buffer Devices -> Simple framebuffer support
 
-**2018.3** Graphics support -- end --
+**2018.3 and 2019.1** Graphics support -- end --
 
 **Input device support**
 
@@ -205,8 +203,6 @@ _**Disable**_ initramfs and PMBus support
 
 **2019.1** USB-c support -- end --
 
-**Other Devices**
-
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
 **2019.1** SPI support -- start --
@@ -218,6 +214,12 @@ _**Disable**_ initramfs and PMBus support
 > Device Drivers -> SPI support -> \<*\> 
 
 **2019.1** SPI support -- end --
+
+**Other Devices**
+
+> Device Drivers -> Userspace I/O drivers -> \<*\> Userspace I/O platform driver with generic IRQ handling
+
+> Device Drivers -> GNSS receiver support
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
