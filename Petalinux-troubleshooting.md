@@ -33,6 +33,13 @@ except locale.Error:
 set
 > `OE_TERMINAL = "xterm"`
 
-* ERROR: The postinstall intercept hook 'update_font_cache' failed, details in /Petalinux/Builds/2019.1/ZU4EV/build/tmp/work/plnx_zynqmp-xilinx-linux/petalinux-user-image/1.0-r0/temp/log.do_rootfs - [solution](https://forums.xilinx.com/t5/Embedded-Linux/error-petalinux-build/td-p/1005383)
+* ERROR: The postinstall intercept hook 'update_font_cache' failed, details in /Petalinux/Builds/2019.1/ZU4EV/build/tmp/work/plnx_zynqmp-xilinx-linux/petalinux-user-image/1.0-r0/temp/log.do_rootfs - Solution:
+```
+$ sudo dpkg-configure dash
+```
+>  select NO -> for setting bash as main main console
+$ sudo chown -R pedro:pedro /Petalinux/
+$ sudo chmod -R 755 /Petalinux
+```
 
 [Return Home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
