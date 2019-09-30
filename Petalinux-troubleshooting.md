@@ -38,6 +38,7 @@ set
 $ sudo dpkg-configure dash
 ```
 >  select NO -> for setting bash as main main console
+```
 $ sudo chown -R pedro:pedro /Petalinux/
 $ sudo chmod -R 755 /Petalinux
 ```
