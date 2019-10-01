@@ -219,6 +219,12 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> Userspace I/O drivers -> \<*\> Userspace I/O platform driver with generic IRQ handling
 
+**2019.1** Userspace I/O drivers -- start --
+
+> Device Drivers -> Userspace I/O drivers -> Xilinx AI Engine driver
+
+**2019.1** Userspace I/O drivers -- end --
+
 > Device Drivers -> GNSS receiver support
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
