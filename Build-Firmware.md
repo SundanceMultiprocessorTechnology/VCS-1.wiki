@@ -211,7 +211,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> SPI support -> \<*\> SPI slave handler reporting boot up time
 
-> Device Drivers -> SPI support -> \<*\> 
+> Device Drivers -> SPI support -> \<*\> SPI slave handler controlling system state
 
 **2019.1** SPI support -- end --
 
