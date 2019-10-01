@@ -169,3 +169,5 @@ Now validate the DSA file by running following command
 $ validate_dsa design_1.dsa -verbose
 ```
 If no errors your DSA file is generated for the Vivado SDx and can be used to create a software platform.
+
+[Return Home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
