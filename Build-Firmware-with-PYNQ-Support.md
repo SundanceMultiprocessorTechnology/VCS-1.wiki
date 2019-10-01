@@ -45,6 +45,9 @@ ARCH_${BOARD} := arm
 BSP_${BOARD} := <BOARD>.bsp
 BITSTREAM_${BOARD} := <BOARD>.bit
 ```
+
+* All files needed can be found in https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/Petalinux/2018.3
+
 ## Building the Image
 1. run `vagrant reload` to restart the vm with your board folder inside
 2. Source the appropriate settings files from PetaLinux, Vivado, and SDx.
