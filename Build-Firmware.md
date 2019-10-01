@@ -225,7 +225,15 @@ _**Disable**_ initramfs and PMBus support
 
 **2019.1** Userspace I/O drivers -- end --
 
-> Device Drivers -> GNSS receiver support
+**2019.1** GNSS receiver support -- start --
+
+> Device Drivers -> \<*\> GNSS receiver support
+
+> Device Drivers -> \<*\> GNSS receiver support -> \<*\> SiRFstar GNSS receiver support 
+
+> Device Drivers -> \<*\> GNSS receiver support -> \<*\> u-blox GNSS receiver support
+
+**2019.1** GNSS receiver support -- end --
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
