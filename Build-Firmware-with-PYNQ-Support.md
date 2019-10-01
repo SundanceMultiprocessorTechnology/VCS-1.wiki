@@ -1,5 +1,3 @@
-# Build PYNQ For VCS-1
-
 ## Preparing the Environment
 1. Clone the PYNQ Repositiory
 
