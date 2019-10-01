@@ -412,6 +412,7 @@ chosen{
  status = "disabled";
 };
 
+/*
 ///////////////////////////// DPU CORE ////////////////////
 &amba{
         dpu{
@@ -425,7 +426,7 @@ chosen{
                 };
         };
 };
-
+*/
 
 ```
 _Create the file "0001-spi-mod.patch"_
@@ -692,40 +693,28 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/F
 $ petalinux-package --boot --format BIN --fsbl images/linux/fsbl.elf --fpga images/linux/design_1_wrapper.bit --u-boot --pmufw images/linux/pmufw.elf
 ```
 
-**2018.3**
+**2018.3 and 2019.1**
 ```
 $ petalinux-package --boot --format BIN --fsbl images/linux/fsbl.elf --fpga images/linux/system.bit --u-boot --pmufw images/linux/pmufw.elf
 ```
 
-
-**For 2018.3 only:**
-
 You need to load the UIO driver manually:
-
 _copy the folder from the Petalinux project_
+
 ```
 $ mkdir -p tmp/rootfs/lib/modules
+```
+**2018.3**
+```
 $ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ tmp/rootfs/lib/modules
+```
+**2019.1**
+```
+$ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.19-xilinx-v2019.1+gitAUTOINC+9811303824-r0/image/lib/modules/4.19.0-xilinx-v2019.1/ tmp/rootfs/lib/modules
 ```
 where the <target> is the system file onthe uSD
 
 in the system file on the uSD, open /etc/modules and add uio_pdrv_genirq.ko
-
-**For Docker:**
-+ copy the folder from the Petalinux project 
-```
-$ mkdir -p tmp/rootfs/lib/modules
-$ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ tmp/rootfs/lib/modules
-```
-where the \<target\> is the system file onthe uSD
-
-boot linux then:
-
-```
-# sudo apt install module-init-tools
-# sudo depmod -a
-# sudo addgroup ${USER} docker
-```
 
 # Preparing SD Card
 
