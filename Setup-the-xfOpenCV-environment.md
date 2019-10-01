@@ -109,3 +109,5 @@ close the file.
 21. If the library is already present please go ahead and add it to the project by clicking on Xilinx menu and selecting SDx libraries option and adding xfopencv to the present project.
 22. Before building the example one needs to set up the build environment. In the project Navigation folder left click on the project name and select c/c++ build settings. In the window select the Directories category under the SDSCC compiler setting and click the green + button and select workspace in the opened window. Now please select the libs/xfopencv/include under the project name. Add it.
 23. Do the same for SDS++ Compiler Directories settings and the SDS++ Linker Libraries search path.
+
+[Return Home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
