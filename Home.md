@@ -1,4 +1,4 @@
-# Welcome to the Sundance wiki.
+# Welcome to the Sundance's VCS-1 wiki.
 ![](https://www.sccpre.cat/mypng/detail/401-4019322_home-sundance-logo-sundance-multiprocessor-technology-ltd.png)
 
 # License
