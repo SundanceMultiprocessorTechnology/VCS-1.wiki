@@ -206,8 +206,6 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> USB support -> USB Serial Converter Support -> \<*\>   USB FTDI Single Port Serial Driver
 
-> Device Drivers -> USB support -> USB Serial Converter Support -> \<*\>   USB FTDI Single Port Serial Driver
-
 > Device Drivers -> USB support -> USB Serial Converter Support -> \<*\>   USB Prolific 2303 Single Port Serial Driver
 
 > Device Drivers -> USB support -> USB Serial Converter Support -> \<*\>   USB Debugging Device
