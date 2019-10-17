@@ -706,6 +706,11 @@ from https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Softw
 searched for "SUN_MOD" in the source code from 
 https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/FSBL
 
+**xfsbl_board.c** -> lines 55 - 58, 773 - 834, 851 - 873
+**xfsbl_board.h** -> lines 62 - 74
+**xsflbl_hooks.c** -> lines 55 - 60, 100 - 133
+**xfsbl_main.c** -> lines 364 -367
+
 +  copy the fsbl.elf you just built in your petalinux project folder under images/linux
 
 **2017.4**
