@@ -1,5 +1,5 @@
-#WiFI support
-##Recompile the kernel (petalinux) with the following options on:
+# WiFI support
+## Recompile the kernel (petalinux) with the following options on:
 > Networking Support -> Wireless -> cfg80211 - wireless configuration API <br/>
 > Networking Support -> Wireless -> Generic IEEE 802.11 Networking Stack (mac80211) <br/>
 > Device Drivers -> Network device support -> Wireless LAN -> [*] rt2800usb - Include support for rt53xx devices (EXPERIMENTAL) <br/>
@@ -15,7 +15,7 @@
 
 ## Generate the kernel and copy the boot files using the steps described [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 
-##Boot the OS and login and install required packets
+## Boot the OS and login and install required packets
 ```
 $ sudo apt update
 $ sudo apt upgrade -y
@@ -23,7 +23,7 @@ $ sudo apt purge wpasupplicant network-manager -y
 $ sudo apt install linux-firmware wpasupplicant -y
 ```
 
-##Modify the device name to wlan0
+## Modify the device name to wlan0
 ```
 $ ln -s /dev/null /etc/systemd/network/99-default.link
 $ sudo nano /etc/udev/rules.d/72-wifi-name.rules
@@ -53,7 +53,7 @@ Reboot
 ```
 $ sudo reboot
 ```
-##Start stop wlan
+## Start stop wlan0
 ```
 $ sudo ifup wlan0 
 $ sudo ifdown wlan0
