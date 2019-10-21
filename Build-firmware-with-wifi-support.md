@@ -1,29 +1,29 @@
 # WiFI support
 ## Recompile the kernel (petalinux) with the following options on:
 > Networking Support -> Wireless -> cfg80211 - wireless configuration API <br/>
-<br/>
+
 > Networking Support -> Wireless -> Generic IEEE 802.11 Networking Stack (mac80211) <br/>
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN -> [\*] rt2800usb - Include support for rt53xx devices (EXPERIMENTAL) <br/>
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN \<\*\> -> MediaTek MT7601U (USB) support 
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN -> Ralink driver support<br/>
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN -> Ralink driver support -> Ralink rt27xx/rt28xx/rt30xx<br/>
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN -> [\*] Realtek Devices<br/>
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN -> \<\*\> Realtek rtlwifi family of devices <br/> 
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN -> \<\*\> Realtek rtlwifi family of devices -> \<\*\> Realtek RTL8192CU/RTL8188CU USB Wireless Network Adapter <br/>
-<br/>
+
 > Device Drivers -> Network device support -> Wireless LAN -> \<\*\> Realtek rtlwifi family of devices -> \<\*\>   Realtek RTL8188EE Wireless Network Adapter <br/>
-<br/>
+
 > Device Drivers -> [\*] Staging Drivers <br/>
-<br/>
+
 > Device Drivers -> [\*] Staging Drivers -> \<M\> Realtek RTL8188EU Wireless LAN NIC driver <br/>
-<br/>
+
 > Device Drivers -> [\*] Staging Drivers -> [\*] Realtek RTL8188EU AP mode (NEW) <br/>
 
 ## Generate the kernel and copy the boot files using the steps described [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
