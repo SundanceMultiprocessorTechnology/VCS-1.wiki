@@ -1,6 +1,6 @@
 # WiFI support
 ## Recompile the kernel (petalinux) with the following options on:
-> Networking Support -> Wireless -> cfg80211 - wireless configuration API 
+> Networking Support -> Wireless -> cfg80211 - wireless configuration API <br/>
 <br/>
 > Networking Support -> Wireless -> Generic IEEE 802.11 Networking Stack (mac80211) <br/>
 <br/>
