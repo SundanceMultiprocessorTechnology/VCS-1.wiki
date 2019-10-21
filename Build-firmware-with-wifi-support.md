@@ -3,6 +3,7 @@
 > Networking Support -> Wireless -> cfg80211 - wireless configuration API <br/>
 > Networking Support -> Wireless -> Generic IEEE 802.11 Networking Stack (mac80211) <br/>
 > Device Drivers -> Network device support -> Wireless LAN -> [\*] rt2800usb - Include support for rt53xx devices (EXPERIMENTAL) <br/>
+> Device Drivers -> Network device support -> Wireless LAN \<\*\> -> MediaTek MT7601U (USB) support 
 > Device Drivers -> Network device support -> Wireless LAN -> Ralink driver support<br/>
 > Device Drivers -> Network device support -> Wireless LAN -> Ralink driver support -> Ralink rt27xx/rt28xx/rt30xx<br/>
 > Device Drivers -> Network device support -> Wireless LAN -> [\*] Realtek Devices<br/>
