@@ -1,6 +1,5 @@
 # WiFI support
 ## Recompile the kernel (petalinux) with the following options on:
-```
 Networking Support -> Wireless -> cfg80211 - wireless configuration API <br/>
 Networking Support -> Wireless -> Generic IEEE 802.11 Networking Stack (mac80211) <br/>
 Device Drivers -> Network device support -> Wireless LAN -> \[*\] rt2800usb - Include support for rt53xx devices (EXPERIMENTAL) <br/>
@@ -13,7 +12,7 @@ Device Drivers -> Network device support -> Wireless LAN -> \<*\> Realtek rtlwif
 Device Drivers -> \[*\] Staging Drivers <br/>
 Device Drivers -> \[*\] Staging Drivers -> \<M\> Realtek RTL8188EU Wireless LAN NIC driver <br/>
 Device Drivers -> \[*\] Staging Drivers -> \[*\] Realtek RTL8188EU AP mode (NEW) <br/>
-```
+
 ## Generate the kernel and copy the boot files using the steps described [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 
 ## Boot the OS and login and install required packets
