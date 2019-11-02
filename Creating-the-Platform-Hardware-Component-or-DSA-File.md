@@ -150,8 +150,11 @@ IMPORTANT: Every platform must declare one default clock with the is_default par
 **NOTE:** Other tcl commands to set up the details of the dsa file 
 
 > set_property dsa.vendor {sundance} [current_project]
+
 > set_property dsa.board_id {lib} [current_project]
+
 > set_property dsa.version {1.0} [current_project]
+
 > set_property dsa.name {design_1.dsa} [current_project]
 
 Important the DSA file name should be the same as your board design name.
