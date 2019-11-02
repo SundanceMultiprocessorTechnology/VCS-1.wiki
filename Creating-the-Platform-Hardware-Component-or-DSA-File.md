@@ -129,7 +129,7 @@ The Tcl command for setting the PFM.CLOCK property is as follows :
 > set_property PFM.CLOCK { <port_name> {parameters} \
 > <port2> {parameters} ...} [get_bd_cells <cell_name>]
 
-The TCL script for the target board Clock Interfaces is as follows
+The TCL script for the target board Clock Interfaces is as follows (the below script is for zu4cg board. Modifications to the clock is needed if the board being designed on is different)
 
 > set_property PFM.CLOCK {pl_clk0 {id "2" is_default "true" proc_sys_reset "/rst_ps8_0_100M"} pl_clk1 {id "3" > is_default "false" proc_sys_reset "/proc_sys_reset_0"}} [get_bd_cells /zynq_ultra_ps_e_0]
   
