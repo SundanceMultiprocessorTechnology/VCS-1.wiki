@@ -66,7 +66,7 @@ The Hardware Component of a Platform captures the logical and physical interface
 ## Steps
 Following are the TCL commands to create the DSA file if one wants to use the Vivado GUI to create the DSA file please refer [Creating the Platform Hardware Component](https://www.xilinx.com/html_docs/xilinx2018_3/sdsoc_doc/hbw1532064985184.html) 
 
-Open vivado and run the following tcl scripts (adjust the path so it relflects where your design_1.bd is located)
+Open vivado and run the following commands in the Tcl (adjust the path so it relflects where your design_1.bd is located)
 * open_bd_design  C:/Data/project1/project1.src/sources_1/bd/design_1/design_1.bd 
 
 * The Platform Identification property (PFM_NAME) must be set in the hardware design to define the Vendor, Library, Name, and Version (VLNV) of the platform.
@@ -99,7 +99,9 @@ The Tcl command for setting the PFM.AXI_PORT property is:
 The target board design TCL script for AXI Interfaces is as follows  
 
 > set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
+
 > set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
+
 > set_property PFM.AXI_PORT {M_AXI_HPM0_FPD {memport "M_AXI_GP" sptag "" memory ""} M_AXI_HPM0_LPD {memport "M_AXI_GP" sptag "" memory ""} S_AXI_HP0_FPD {memport "S_AXI_HP" sptag "" memory ""}} [get_bd_cells /zynq_ultra_ps_e_0]
 
 > Argument Description
