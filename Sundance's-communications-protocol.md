@@ -25,6 +25,7 @@ Note that the commands are comma "," separated
 | payload | Fields required by each command |
 
 List of devices
+
 | id | Description |
 | --- | --- |
 | 0 | VCS main unit |
