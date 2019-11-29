@@ -50,7 +50,7 @@ $ docker load --input armv7_vcs-1.tar
 ```
 ARMv8 image (arm64)
 ```
-$ docker load --input armv8_vcs-1.tar
+$ docker load --input arm64v8_ubuntu_vcs-1.tar.gz
 ```
 4. Run the docker container
 
