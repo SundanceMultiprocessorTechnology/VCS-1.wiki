@@ -40,7 +40,7 @@ $ xz -d armv7_vcs-1.tar.xz
 ARMv8 image (arm64)
 ```
 $ wget https://files.sundance.solutions/Shared/arm64v8_ubuntu_vcs-1.tar.gz
-$ xz -d armv8_vcs-1.tar.xz
+$ gz -d arm64v8_ubuntu_vcs-1.tar.gz
 ```
 3. Load the container
 
