@@ -39,7 +39,7 @@ $ xz -d armv7_vcs-1.tar.xz
 ```
 ARMv8 image (arm64)
 ```
-$ wget https://files.sundance.solutions/Shared/arm64v8_ubuntu_vcs-1.tar.gz
+$ wget https://files.sundance.solutions/Shared/vcs-1_arm64.tar.gz.xz
 ```
 3. Load the container
 
@@ -49,7 +49,7 @@ $ docker load --input armv7_vcs-1.tar
 ```
 ARMv8 image (arm64)
 ```
-$ docker load --input arm64v8_ubuntu_vcs-1.tar.gz
+$ docker load --input vcs-1_arm64.tar.gz.xz
 ```
 4. Run the docker container
 
@@ -61,18 +61,7 @@ $ docker run -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static --rm -it armv7
 ARMv8 image (arm64)
 
 ```
-$ docker run -v /usr/bin/qemu-aarch64-static:/usr/bin/qemu-aarch64-static --rm -it arm64v8/ubuntu/vcs-1:latest
-
-```
-5. goto the compiled repositories
-```
-$ su - ubuntu
-```
-> password: temppwd
-```
-$ cd /media/usb1/repositories
-$ ls
-$ cd <target_library>/build
+$ docker run --network host -v /usr/bin/qemu-aarch64-static:/usr/bin/qemu-aarch64-static --rm -it arm64v8/ubuntu/vcs-1:runtime
 ```
 
 [Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
