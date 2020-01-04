@@ -1,7 +1,7 @@
-# Generating the kernel - Petalinux 2019-2
+# Generation of the kernel - Petalinux 2019-2
 
-## Setup Environmental variables
-Step 1: 
+## Setup environment
+### Step 1: Export environmental variables
 ```
 $ export PETA_PROJ_HOME="/Petalinux/Builds/$XILINX_VER"
 $ export VITIS_PROJ_HOME="$HOME/vitis_workspace"
@@ -18,8 +18,8 @@ Assumptions:
 * Vivado buiklds `$HOME/Development/Xilinx/Builds/$XILINX_VER`
 * Petalinux builds `/Petalinux/Builds/$XILINX_VER`
 
-## Create project from template:
-Step 2: 
+## Create project:
+### Step 2: **Create project from template**
 
 ```
 $ cd $PETALINUX_PROJECT_HOME
@@ -31,11 +31,16 @@ $ petalinux-config --get-hw-description=$VIVADO_PROJ_HOME/VCS-1/
 Assumptions:
 * The hardware project has been created successfully in folder `$VIVADO_PROJ_HOME/VCS-1/`
 
-**Configure boot files**
+### Step 3: **Configure boot files**
 > config System -> Image Packaging Configuration -> (X) EXT (SD/eMMC/QSPI/SATA/USB)
 
 Save and exit
 
-**Configure kernel**
+### Step 4: **Configure kernel**
+Disable initramfs
+> General setup -> Initial RAM file system and RAM disk (initramfs/initrd) support
+
+
+
 
 
