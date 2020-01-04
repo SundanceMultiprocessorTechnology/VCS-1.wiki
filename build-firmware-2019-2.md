@@ -33,6 +33,7 @@ Assumptions:
 
 **Configure boot files**
 > config System -> Image Packaging Configuration -> (X) EXT (SD/eMMC/QSPI/SATA/USB)
+
 Save and exit
 
 **Configure kernel**
