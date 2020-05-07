@@ -35,7 +35,7 @@ $ petalinux-config --get-hw-description=./
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> dtb image settings -> image storage media -> from boot image
 
 > Image Packaging Configurations -> Root filesystem type -> SD card
-## Step 3 Configure petalinux Kernal
+## Step 3 Configure petalinux Kernel
 
 > Follow steps for 19.1 in: https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware
 
