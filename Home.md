@@ -17,6 +17,8 @@ The VCS-1 SDK is made available using the GPL-V3 open source license.
 
 1.5. [Create the DSA file](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Creating-the-Platform-Hardware-Component-or-DSA-File)
 
+1.6. [Build firmware with standalone tests](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-the-firmware-with-standalone-tests)
+
 2. Software
 
 2.1. [VS-2 Embedded Computing System](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/VS-2-Embedded-Computing-System)
