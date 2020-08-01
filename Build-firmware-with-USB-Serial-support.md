@@ -1,6 +1,5 @@
-# USB serial support
+# USB Serial support
 ## Recompile the kernel (Petalinux) with the following options on:
-
 
 > Device Drivers -> USB support -> USB Serial Converter Support
 
@@ -17,6 +16,5 @@
 > Device Drivers -> USB support -> USB Serial Converter Support -> \<*\>   USB Prolific 2303 Single Port Serial Driver
 
 > Device Drivers -> USB support -> USB Serial Converter Support -> \<*\>   USB Debugging Device
-
 
 [Return to the build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
