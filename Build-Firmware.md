@@ -103,10 +103,9 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> USB support -> \<*\> USB/IP support
 
-> Device Drivers -> SPI support -> User mode SPI device driver support
-
-
 **Other Devices**
+
+> Device Drivers -> SPI support -> User mode SPI device driver support
 
 > Device Drivers -> Userspace I/O drivers -> \<*\> Userspace I/O platform driver with generic IRQ handling
 
