@@ -1,0 +1,15 @@
+**2017.4** Graphics support -- start --
+
+> Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
+
+**2017.4** Graphics support -- end --
+
+**2018.3 and 2019.2** Graphics support -- start --
+
+> Device Drivers -> Graphics support -> \<*\> ARM Mali Display Processor
+
+> Device Drivers -> Graphics support -> \<*\> Xilinx Zynq OpenCL
+
+> Device Drivers -> Graphics support -> Frame buffer Devices -> Simple framebuffer support
+
+**2018.3 and 2019.2** Graphics support -- end --
