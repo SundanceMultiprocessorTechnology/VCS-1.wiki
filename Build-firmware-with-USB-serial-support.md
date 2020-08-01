@@ -1,7 +1,6 @@
 # USB serial support
 ## Recompile the kernel (Petalinux) with the following options on:
 
-** Only for USB Serial support ** -- START --
 
 > Device Drivers -> USB support -> USB Serial Converter Support
 
@@ -19,4 +18,5 @@
 
 > Device Drivers -> USB support -> USB Serial Converter Support -> \<*\>   USB Debugging Device
 
-** Only for USB Serial support ** -- END --
+
+[Return to the build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
