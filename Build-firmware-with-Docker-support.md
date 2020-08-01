@@ -1,6 +1,5 @@
 # Docker support
-## Recompile the kernel (petalinux) with the following options on:
-**Networking Support** (docker):
+## Recompile the kernel (Petalinux) with the following options on:
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> \<*\> Netfilter connection tracking support
 
