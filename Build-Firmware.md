@@ -104,20 +104,20 @@ This generates a Hardware Platform project, FSBL project, App project, and a BOO
 
 ## Steps:
 
-1. Create a folder wherever you want.
-**2017.4 and 2018.3**:
-2. Copy the generated .hdf file in it.
-**2019.2**:
-2. Copy the generated .xsa file in it.
+1. Create a folder wherever you want.<br>
+**2017.4 and 2018.3**:<br>
+2. Copy the generated .hdf file in it.<br>
+**2019.2**:<br>
+2. Copy the generated .xsa file in it.<br>
 3. Assuming Petalinux is installed, and the current directory is created previously: 
 ```
 $ petalinux-create --type project --template zynqMP --name FM191_kernel
 ```
-**2017.4 and 2018.3**:
+**2017.4 and 2018.3**:<br>
 ```
 $ cd FM191_kernel && mv ../*.hdf .
 ```
-**2019.2**:
+**2019.2**:<br>
 ```
 $ cd FM191_kernel && mv ../*.xsa .
 ```
