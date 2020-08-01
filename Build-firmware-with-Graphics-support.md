@@ -1,3 +1,6 @@
+# Graphics support
+## Recompile the kernel (Petalinux) with the following options on:
+
 **2017.4** Graphics support -- start --
 
 > Device Drivers -> Graphics support -> OpenCL, Simple Framebuffer
