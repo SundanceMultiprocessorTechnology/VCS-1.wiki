@@ -61,7 +61,7 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 
 > Xilinx/SDK/2019.2/data/boards/board_files/
 
-> Xilinx/Scout/2019.2/data/boards/board_files/
+> Xilinx/Vitis/2019.2/data/boards/board_files/
 
 > Xilinx/petalinux/2019.2/tools/xsct/data/boards/board_files/
 
