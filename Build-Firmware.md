@@ -129,7 +129,13 @@ $ petalinux-config --get-hw-description -p .
 
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> dtb image settings -> image storage media -> from boot image
 
+**2017.4 and 2018.3**:<br>
+
 > Image Packaging Configurations -> Root filesystem type -> SD card
+
+**2019.2**:<br>
+
+> Image Packaging Configurations -> Root filesystem type -> EXT (SD/eMMC/QSPI/SATA/USB)
 
 Save the configuration and exit
 ```
