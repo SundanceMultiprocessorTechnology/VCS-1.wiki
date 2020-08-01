@@ -35,3 +35,5 @@ xsct% source <project_path>/FM191_ZXXXX.sh
 This generates a Hardware Platform project, FSBL project, App project, and a BOOT.bin file.
 
 **NOTE:** The procedure for creating a project based on FM191-RU and FM191-RU (RPI) -which provides RPI GPIO pinout interfaces- is the same._
+
+[Return Home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
