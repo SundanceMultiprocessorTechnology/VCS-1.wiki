@@ -122,7 +122,7 @@ $ cd FM191_kernel && mv ../*.hdf .
 $ cd FM191_kernel && mv ../*.xsa .
 ```
 $ petalinux-config --get-hw-description -p . 
-```
+
 **Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-troubleshooting)**
 
 > Subsystem AUTO Hardware Settings -> Advanced bootable images storage Settings -> boot image settings -> image storage media -> primary SD
@@ -138,9 +138,9 @@ $ petalinux-config --get-hw-description -p .
 > Image Packaging Configurations -> Root filesystem type -> EXT (SD/eMMC/QSPI/SATA/USB)
 
 Save the configuration and exit
-```
+
 $ petalinux-config -c kernel
-```
+
 
 **Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-troubleshooting)**
 
