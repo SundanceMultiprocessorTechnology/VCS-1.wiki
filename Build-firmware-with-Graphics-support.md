@@ -16,3 +16,6 @@
 > Device Drivers -> Graphics support -> Frame buffer Devices -> Simple framebuffer support
 
 **2018.3 and 2019.2** Graphics support -- end --
+
+
+[Return to the build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
