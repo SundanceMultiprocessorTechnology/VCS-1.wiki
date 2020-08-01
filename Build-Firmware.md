@@ -105,8 +105,6 @@ _**Disable**_ initramfs and PMBus support
 
 **Other Devices**
 
-> Device Drivers -> SPI support -> User mode SPI device driver support
-
 > Device Drivers -> Userspace I/O drivers -> \<*\> Userspace I/O platform driver with generic IRQ handling
 
 **2019.2** Userspace I/O drivers -- start --
