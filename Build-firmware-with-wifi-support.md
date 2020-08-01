@@ -1,4 +1,4 @@
-# WiFI support
+# WiFi support
 ## Recompile the kernel (petalinux) with the following options on:
 > Networking Support -> Wireless -> cfg80211 - wireless configuration API <br/>
 
