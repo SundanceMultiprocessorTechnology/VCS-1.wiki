@@ -39,8 +39,9 @@ $ sudo dpkg-configure dash
 ```
 >  select NO -> for setting bash as main main console
 ```
-$ sudo chown -R pedro:pedro /Petalinux/
+$ sudo chown -R $USER:$USER /Petalinux/
 $ sudo chmod -R 755 /Petalinux
 ```
 
-[Return Home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
+
+[Return Build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
