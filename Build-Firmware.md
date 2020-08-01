@@ -105,11 +105,22 @@ This generates a Hardware Platform project, FSBL project, App project, and a BOO
 ## Steps:
 
 1. Create a folder wherever you want.
+**2017.4 and 2018.3**:
 2. Copy the generated .hdf file in it.
+**2019.2**:
+2. Copy the generated .xsa file in it.
 3. Assuming Petalinux is installed, and the current directory is created previously: 
 ```
 $ petalinux-create --type project --template zynqMP --name FM191_kernel
+```
+**2017.4 and 2018.3**:
+```
 $ cd FM191_kernel && mv ../*.hdf .
+```
+**2019.2**:
+```
+$ cd FM191_kernel && mv ../*.xsa .
+```
 $ petalinux-config --get-hw-description -p . 
 ```
 **Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-troubleshooting)**
