@@ -7,3 +7,6 @@
 > Xilinx/SDK/2018.3/data/boards/board_files/
 
 > Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/
+
+
+[Return Build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
