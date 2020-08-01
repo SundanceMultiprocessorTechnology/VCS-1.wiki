@@ -57,7 +57,6 @@ make
 4. The build flow can take several hours.
 
 
-
-[Return Home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
+[Return to the build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
 
 
