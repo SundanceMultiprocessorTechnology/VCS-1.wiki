@@ -117,8 +117,6 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
-> Device Drivers -> PHY Subsystem -> Xilinx ZynqMP PHY driver
-
 
 **Save the configuration and exit**
 
