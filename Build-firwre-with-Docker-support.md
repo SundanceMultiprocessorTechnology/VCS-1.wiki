@@ -132,4 +132,4 @@ IMAGE_INSTALL_append = " connman"
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> Core Netfilter Configuration -> {*} ipv4/IPV6 redirect support
 
 
-[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
+[Return Build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
