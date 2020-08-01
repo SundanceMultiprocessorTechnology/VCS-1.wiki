@@ -456,13 +456,13 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Software/F
 $ petalinux-package --boot --format BIN --fsbl images/linux/fsbl.elf --fpga images/linux/design_1_wrapper.bit --u-boot --pmufw images/linux/pmufw.elf
 ```
 
-**2018.3 and 2019.1**
+**2018.3 and 2019.2**
 ```
 $ petalinux-package --boot --format BIN --fsbl images/linux/fsbl.elf --fpga images/linux/system.bit --u-boot --pmufw images/linux/pmufw.elf
 ```
 
 You need to load the UIO driver manually:
-_copy the folder from the Petalinux project_
+_copy the folder from the Petalinux project for <=2018.3_
 
 ```
 $ mkdir -p tmp/rootfs/lib/modules
@@ -471,11 +471,11 @@ $ mkdir -p tmp/rootfs/lib/modules
 ```
 $ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.14-xilinx-v2018.3+gitAUTOINC+eeab73d120-r0/image/lib/modules/4.14.0-xilinx-v2018.3/ tmp/rootfs/lib/modules
 ```
-**2019.1**
-```
-$ cp -r build/tmp/work/plnx_zynqmp-xilinx-linux/linux-xlnx/4.19-xilinx-v2019.1+gitAUTOINC+9811303824-r0/image/lib/modules/4.19.0-xilinx-v2019.1/ tmp/rootfs/lib/modules
-```
-where the <target> is the system file onthe uSD
+**2019.2**
+
+No need to create folder nor copy. _empty source folder_
+
+where the <target> is the system file on the uSD
 
 in the system file on the uSD, open /etc/modules and add uio_pdrv_genirq.ko
 
@@ -552,7 +552,7 @@ $ cp images/linux/image.ub tmp/BOOT
 $ cd tmp
 $ zip boot_files.zip -r * 
 ```
-12. Unzip and fix the permissions (Assumming the SD card is mounted at /media/sdcard)
+12. Unzip and fix the permissions (Assuming the SD card is mounted at /media/sdcard)
 
 ```
 $ unzip boot_files /media/sdcard
