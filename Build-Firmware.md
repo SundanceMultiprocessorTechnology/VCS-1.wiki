@@ -160,7 +160,7 @@ _**Disable**_ initramfs and PMBus support
 
 **2017.4** Graphics support -- end --
 
-**2018.3 and 2019.1** Graphics support -- start --
+**2018.3 and 2019.2** Graphics support -- start --
 
 > Device Drivers -> Graphics support -> \<*\> ARM Mali Display Processor
 
@@ -168,35 +168,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> Graphics support -> Frame buffer Devices -> Simple framebuffer support
 
-**2018.3 and 2019.1** Graphics support -- end --
-
-**Input device support**
-
-> Device Drivers -> Input device support -> Event interface
-
-> Device Drivers -> Input device support -> Keyboards
-
-> Device Drivers -> Input device support-> \<*\> Mice
-
-**Multimedia support**
-
-> Device Drivers -> Multimedia support -> Media USB Adapters -> USB Video Class (UVC)
-
-> Device Drivers -> Multimedia support -> Cameras/video grabbers support’
-
-> Device Drivers -> Multimedia support - >V4L platform devices
-
-**HID support**
-
-> Device Drivers -> HID support -> Generic HID driver
-
-> Device Drivers -> HID support -> USB HID support -> USB HID transport layer
-
-**Sound card support**
-
-> Device Drivers -> Sound card support
-
-> Device Drivers-> Sound card support-> Advanced Linux Sound Architecture enabling ALSA support
+**2018.3 and 2019.2** Graphics support -- end --
 
 **USB Support**
 
@@ -228,7 +200,7 @@ _**Disable**_ initramfs and PMBus support
 ** Only for USB Serial support ** -- END --
 
 
-**2019.1** USB-c support -- start --
+**2019.2** USB-c support -- start --
 
 > Device Drivers -> USB support -> USB Type-C Support -> \<*\> USB Type-C Port Controller Manager
 
@@ -236,11 +208,11 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> USB support -> USB Type-C Support -> \<*\> USB Type-C Connector System Software Interface driver
 
-**2019.1** USB-c support -- end --
+**2019.2** USB-c support -- end --
 
 > Device Drivers -> SPI support -> User mode SPI device driver support
 
-**2019.1** SPI support -- start --
+**2019.2** SPI support -- start --
 
 > Device Drivers -> SPI support -> \[*\]SPI slave protocol handlers
 
@@ -248,19 +220,19 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> SPI support -> \<*\> SPI slave handler controlling system state
 
-**2019.1** SPI support -- end --
+**2019.2** SPI support -- end --
 
 **Other Devices**
 
 > Device Drivers -> Userspace I/O drivers -> \<*\> Userspace I/O platform driver with generic IRQ handling
 
-**2019.1** Userspace I/O drivers -- start --
+**2019.2** Userspace I/O drivers -- start --
 
 > Device Drivers -> Userspace I/O drivers -> Xilinx AI Engine driver
 
-**2019.1** Userspace I/O drivers -- end --
+**2019.2** Userspace I/O drivers -- end --
 
-**2019.1** GNSS receiver support -- start --
+**2019.2** GNSS receiver support -- start --
 
 > Device Drivers -> \<*\> GNSS receiver support
 
@@ -268,7 +240,7 @@ _**Disable**_ initramfs and PMBus support
 
 > Device Drivers -> \<*\> GNSS receiver support -> \<*\> u-blox GNSS receiver support
 
-**2019.1** GNSS receiver support -- end --
+**2019.2** GNSS receiver support -- end --
 
 > Device Drivers -> Pulse-Width Modulation (PWM) Support
 
