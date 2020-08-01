@@ -6,3 +6,6 @@
 > Device Drivers -> USB support -> USB Type-C Support -> \<*\> Type-C Port Controller Interface driver
 
 > Device Drivers -> USB support -> USB Type-C Support -> \<*\> USB Type-C Connector System Software Interface driver
+
+
+[Return to the build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
