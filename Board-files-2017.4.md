@@ -1,1 +1,8 @@
-2017.4
+* The host PC used to define these steps is running Ubuntu 18.04 LTS.
+* Place the [Sundace Board Files](https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles) in the following paths:
+
+> Xilinx/Vivado/2017.4/data/boards/board_files/
+
+> Xilinx/SDK/2017.4/data/boards/board_files/
+
+> Petalinux/tools/hsm/data/boards/board_files/
