@@ -1,5 +1,5 @@
 # WiFi support
-## Recompile the kernel (petalinux) with the following options on:
+## Recompile the kernel (Petalinux) with the following options on:
 > Networking Support -> Wireless -> cfg80211 - wireless configuration API <br/>
 
 > Networking Support -> Wireless -> Generic IEEE 802.11 Networking Stack (mac80211) <br/>
@@ -72,4 +72,4 @@ $ sudo ifup wlan0
 $ sudo ifdown wlan0
 ```
 
-[Return home](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Home)
+[Return to the build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware)
