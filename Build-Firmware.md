@@ -20,14 +20,14 @@ https://www.sundance.technology/som-cariers/pc104-boards/emc2-zu4cg/
 * FM191-RU V1, FMC module
 https://www.sundance.technology/system-on-modules-som/fmc-modules/adc-dac-fmc-modules/fm191/
 
-This repository assumes the user has the corresponding license for Vivado 17.4/18.3, and installed Petalinux 17.4/18.3. 
+This repository assumes the user has the corresponding license for Vivado 17.4 or 18.3 or19.2, and the corresponding installed Petalinux 17.4 or 18.3 or 19.2. 
 
 The hardware design is automatically generated using scripts. The user should download the corresponding board files from here:
 https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles
 
 To create the hardware design, for each repository, "ZXXXX", which can be found here:
 https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/Firmware/201X.X
-(being 201X.X either 2017.4 or 2018.3).
+(being 201X.X either 2017.4, 2018.3 or 2019.2).
 * .tcl script to generate the hardware design in Vivado.
 * IP Repo folder with required custom IPs.
 * .xdc constraints file.
@@ -36,7 +36,7 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 * .bif to specify boot file generation paths.
 
 ## NOTES: 
-* The host PC used to define these steps is using Ubuntu 18.04.
+* The host PC used to define these steps is running Ubuntu 18.04 LTS.
 * Place the [Sundace Board Files](https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles) in the following paths:
 
 2017.4:
