@@ -36,32 +36,12 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 * .bif to specify boot file generation paths.
 
 ## NOTES: 
-* The host PC used to define these steps is running Ubuntu 18.04 LTS.
-* Place the [Sundace Board Files](https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/Xilinx/BoardFiles) in the following paths:
+Follow the instructions to place the board files in the correct folders:
 
-2017.4:
+* [Version 2017.4](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Board-files-2017.4)
+* [Version 2018.3](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Board-files-2018.3)
+* [Version 2019.2](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Board-files-2019.2)
 
-> Xilinx/Vivado/2017.4/data/boards/board_files/
-
-> Xilinx/SDK/2017.4/data/boards/board_files/
-
-> Petalinux/tools/hsm/data/boards/board_files/
-
-2018.3:
-
-> Xilinx/Vivado/2018.3/data/boards/board_files/
-
-> Xilinx/SDK/2018.3/data/boards/board_files/
-
-> Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/
-
-2019.2 (SDK has been replaced by Vitis):
-
-> Xilinx/Vivado/2019.2/data/boards/board_files/
-
-> Xilinx/Vitis/2019.2/data/boards/board_files/
-
-> Petalinux/2019.2/tools/xsct/data/boards/board_files/
 
 # Building the firmware and generating standalone tests
 
