@@ -55,11 +55,9 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-1/tree/master/Hardware/X
 
 > Petalinux/tools/xsct/SDK/2018.3/data/boards/board_files/
 
-2019.2:
+2019.2 (SDK has been replaced by Vitis):
 
 > Xilinx/Vivado/2019.2/data/boards/board_files/
-
-> Xilinx/SDK/2019.2/data/boards/board_files/
 
 > Xilinx/Vitis/2019.2/data/boards/board_files/
 
