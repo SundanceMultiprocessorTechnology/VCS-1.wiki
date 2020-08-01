@@ -1,4 +1,5 @@
-
+# USB-c support
+## Recompile the kernel (Petalinux) with the following options on:
 
 > Device Drivers -> USB support -> USB Type-C Support -> \<*\> USB Type-C Port Controller Manager
 
