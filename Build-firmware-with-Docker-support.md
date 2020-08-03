@@ -11,7 +11,10 @@
 
 > Networking Support -> Networking Options -> Network Packet filtering framework (Netfilter) -> IP: Netfilter Configuration -> \<*\> iptables NAT support
 
-_save and exit_
+**Select an option**
+[Return Build page](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Build-Firmware) to _add more support_. **NOTE** Do not forget to return to this page to complete the next steps. 
+**or**
+1) _save and exit_
 
 _Create the file "docker.cfg"_ 
 ```
