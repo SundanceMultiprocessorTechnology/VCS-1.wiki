@@ -40,6 +40,6 @@ The VCS-1 SDK is made available using the GPL-V3 open source license.
 
 # Contacts
 * Emily Wheatley <emilie.w@sundance.com>
-* Fatima Kishar <fatima.k@sundance.com>
+* Ivica Matic <ivica.m@sundance.com>
 * Jack Bonnell <jack.b@sundance.com>
 * Pedro Machado <pedro.m@sundance.com>
