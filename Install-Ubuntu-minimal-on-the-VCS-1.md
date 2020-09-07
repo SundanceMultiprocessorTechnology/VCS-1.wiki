@@ -8,7 +8,7 @@ $ sudo chmod 755 /media/sdcard/rootfs
 ``` 
 + Insert the SD card in the board, and when it boots, User="ubuntu", Password="temppwd".
 
-1- Download ubuntu base for arm64:<\br>
+1- Download ubuntu base for arm64:<br>
 **Ubuntu 16.04**
 ```
 $ wget http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.6/release/ubuntu-base-16.04.4-base-arm64.tar.gz
