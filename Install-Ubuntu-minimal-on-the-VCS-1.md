@@ -17,6 +17,10 @@ $ wget http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.6/release/ubuntu-bas
 ```
 $ wget http://cdimage.ubuntu.com/ubuntu-base/releases/18.04.5/release/ubuntu-base-18.04.5-base-arm64.tar.gz
 ```
+**Ubuntu 20.04**
+```
+$ wget http://cdimage.ubuntu.com/ubuntu-base/releases/20.04.1/release/ubuntu-base-20.04.1-base-arm64.tar.gz
+```
 
 2- From your host machine, extract the above package to the root partition on a formatted SD card:
 ```
