@@ -15,7 +15,7 @@ $ wget http://cdimage.ubuntu.com/ubuntu-base/releases/16.04.6/release/ubuntu-bas
 ```
 **Ubuntu 18.04**
 ```
-$ wget http://cdimage.ubuntu.com/ubuntu-base/releases/18.04.3/release/ubuntu-base-18.04.3-base-arm64.tar.gz
+$ wget http://cdimage.ubuntu.com/ubuntu-base/releases/18.04.5/release/ubuntu-base-18.04.5-base-arm64.tar.gz
 ```
 
 2- From your host machine, extract the above package to the root partition on a formatted SD card:
