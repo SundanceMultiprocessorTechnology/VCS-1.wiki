@@ -68,7 +68,7 @@ $ apt upgrade
 ```
 $ apt install dialog perl locales sudo net-tools ethtool wireless-tools network-manager \
 wpasupplicant nano wget apt-utils udev iputils-ping nano landscape-common htop terminator \
-build-essential default-jre python-dev python3-dev python-dev
+build-essential python-dev python3-dev python-dev
 $ exit
 $ sudo umount proc 
 $ sudo umount sys
