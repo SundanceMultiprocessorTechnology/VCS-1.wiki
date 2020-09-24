@@ -287,7 +287,7 @@ chosen{
 _Create the file "0001-spi-mod.patch"_
 
 ```
-$ nano project-spec/meta-user/recipes-kernel/linux/linux-xlnx/0001-spi-mod.patch
+$ nano project-spec/meta-user/recipes-bsp/u-boot/0001-spi-mod.patch
 ```
 copy the following and paste in the file:
 
@@ -414,7 +414,7 @@ index cda10719d1d1..4f3779d3aa09 100644
 _Edit the file linux-xlnx_%.bbappend_ add the file references (file://0001-spi-mod.patch): 
 
 ```
-$ nano project-spec/meta-user/recipes-kernel/linux/linux-xlnx_%.bbappend
+$ nano project-spec/meta-user/recipes-bsp/u-boot/linux-xlnx_%.bbappend
 ```
 
 ```
