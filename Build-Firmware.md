@@ -287,7 +287,7 @@ chosen{
 _Create the file "0001-spi-mod.patch"_
 
 ```
-$ nano project-spec/meta-user/recipes-bsp/u-boot/0001-spi-mod.patch
+$ nano project-spec/meta-user/recipes-bsp/u-boot/files/0001-spi-mod.patch
 ```
 copy the following and paste in the file:
 
