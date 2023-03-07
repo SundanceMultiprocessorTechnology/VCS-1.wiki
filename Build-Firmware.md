@@ -62,8 +62,9 @@ $ cd FM191_kernel && mv ../*.hdf .
 **2019.2**:<br>
 ```
 $ cd FM191_kernel && mv ../*.xsa .
-```
+
 $ petalinux-config --get-hw-description -p . 
+```
 
 **Troubleshooting available [here](https://github.com/SundanceMultiprocessorTechnology/VCS-1/wiki/Petalinux-troubleshooting)**
 
